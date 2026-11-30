@@ -1,0 +1,42 @@
+name: SoftDeck CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Install quality tools
+        run: |
+          command -v swiftlint >/dev/null || brew install swiftlint
+          command -v swiftformat >/dev/null || brew install swiftformat
+      - run: Scripts/quality-gate.sh
+
+  verify:
+    runs-on: macos-15
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [packages, ios, macos]
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_16.4.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: xcodebuild -version
+      - name: Validate and test packages
+        if: matrix.platform == 'packages'
+        run: Scripts/packages.sh verify
+      - name: Build app
+        if: matrix.platform != 'packages'
+        run: Scripts/build.sh "${{ matrix.platform }}"
+      - name: Run app tests
+        if: matrix.platform != 'packages'
+        run: Scripts/test.sh "${{ matrix.platform }}"

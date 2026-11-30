@@ -1,0 +1,982 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AA5C87E5F16389CAE6402C6B /* SoftDeckCore */ = {
+			isa = "PBXBuildFile";
+			productRef = 3A892BC880C3CB901522B8AC;
+		};
+		53078FAAE22823043B095CB0 /* SoftDeckModels */ = {
+			isa = "PBXBuildFile";
+			productRef = 2973E559756556D8DDA0D248;
+		};
+		C8596E269E7BA356D8A6A678 /* SoftDeckDesignSystem */ = {
+			isa = "PBXBuildFile";
+			productRef = A98A3B27297DCDA53C1F030A;
+		};
+		44FB5267D7C20CDDDD31D48D /* AgentAppDelegate.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 549A564055650041A584C538;
+		};
+		82DB215F7A86E02AE5973FA9 /* SoftDeckAgentApp.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 2264882C084BE5FC9731844D;
+		};
+		E6C77F53C70585BCE10762AB /* AgentDependencies.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 69ED47CB0A855ECD973717D7;
+		};
+		8989B94211C8B61052E00DD0 /* AgentSettingsView.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = F43E3BE0F9E2D08B6F02F8CB;
+		};
+		878E3985F3C6A26EF216849C /* AgentMenu.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = E8EE22CE95D7CA21CF5C1BB0;
+		};
+		E5BAD5AD13C61CC4384BDBA5 /* AgentStatusModel.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 0B358E7C456B5AB4CEEA980D;
+		};
+		F9C0C26F67F2E4A65CFE7428 /* LocalAgentLifecycle.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 25FA8F8A88073463348BDDD1;
+		};
+		C696015B4C836ECD2E21B8CC /* Assets.xcassets */ = {
+			isa = "PBXBuildFile";
+			fileRef = 4B7CDE5234CC4A1F1E9079AD;
+		};
+		7342A5EDD9F0B066B1019458 /* AgentStatusModelTests.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 2E33304F75A18FCDDA3AA181;
+		};
+		454FAC73FA544FC66EA8BBBC /* AgentMenuTests.swift */ = {
+			isa = "PBXBuildFile";
+			fileRef = 9195A49B9684B1BE50B10E46;
+		};
+		43FB9BC642997914F10663E6 /* SoftDeckStorage in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 027704E6112DCE3FEC9AA209;
+		};
+		152000000000000000000001 /* SoftDeckCloud in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 152000000000000000000002;
+		};
+		72C571F1CC30C6F0AEE38293 /* SoftDeckActions in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 3121C9C3D7C34EEE6A1B00C0;
+		};
+		28FBD42013D7315ADDC320B3 /* SoftDeckSecurity in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = A0A95758F3097CC827C4F2B7;
+		};
+		3895F750095A75DE46C8B61D /* SoftDeckNetworking in Frameworks */ = {
+			isa = PBXBuildFile;
+			productRef = 78B30ED6CA4B13653DD45D24;
+		};
+		C4E0B84AE90B5894601970A8 /* AgentPreferences.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 3E34F007DDC309F9D30F22C9;
+		};
+		E604C32D01C0F567A48DE109 /* AgentServiceViews.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = EE7C9411F0DB58844F25372E;
+		};
+		B6B190BB4A6C1B886CC81A10 /* AgentDashboard.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = AB302CC2A1F89B07B0E89D00;
+		};
+		C332AE5ACFCEAAF5EF875D1C /* ApplicationRegistryService.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 6F83008FE4D7A5837FDBEFF8;
+		};
+		5371B95473EE3422F3E51721 /* AgentDiagnostics.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = BC9A468851B1D089EFE0D931;
+		};
+		815D14C6B0757F933590B872 /* AgentCapabilities.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = D77A71DBE9D01E677CF53F23;
+		};
+		71DF5279C07129E1BDAFB8C5 /* AgentPermissions.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 020B8A0ADF37733041927B7F;
+		};
+		8E9302BD493ED01417962A86 /* PrivacyInfo.xcprivacy */ = {
+			isa = PBXBuildFile;
+			fileRef = DF88046EF94E0660E5B2B6E9;
+		};
+		5B050A81223A8B1B5F1BA038 /* Localizable.xcstrings */ = {
+			isa = PBXBuildFile;
+			fileRef = 5C0400DFCC38F72B51AF5ABC;
+		};
+		D46E9E2DA7CCF65CDB1512C2 /* AgentPairingView.swift */ = {
+			isa = PBXBuildFile;
+			fileRef = 5C14A8CA810AFB2135F5324D;
+		};
+		6212B44FA969E8D688E866BA /* InfoPlist.xcstrings */ = {
+			isa = PBXBuildFile;
+			fileRef = F0C7FEAF4340A7698CEDC10D;
+		};
+		B642B535EB2F0D02AC7A3F59 /* AgentControlView.swift */ = {isa = PBXBuildFile; fileRef = 01111B9D16C0A6706C7891C9; };
+		08383616D4AB4992894DC602 /* LocalAgentActions.swift */ = {isa = PBXBuildFile; fileRef = 08383616D4AB4992894DC601; };
+		181100000000000000000002 /* DesktopResources.swift */ = {isa = PBXBuildFile; fileRef = 181100000000000000000001; };
+		08383616D4AB4992894DC604 /* LocalAudioActions.swift */ = {isa = PBXBuildFile; fileRef = 08383616D4AB4992894DC603; };
+		142000000000000000000001 /* StudioController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000001; };
+		142000000000000000000002 /* StudioWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000002; };
+		142000000000000000000003 /* StudioDeckPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000003; };
+		142000000000000000000004 /* StudioInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000004; };
+		142000000000000000000005 /* StudioLibraryViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000005; };
+		142000000000000000000006 /* StudioWorkflowViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000006; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EFF53C9D86C5410727789DF4 /* SoftDeckAgentTests-proxy */ = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 52F96D076EDD4A66F601ADAE;
+			proxyType = 1;
+			remoteGlobalIDString = 73D5BE7286B2CA9305E4E55B;
+			remoteInfo = "SoftDeck Agent";
+		};
+		5DFDA6F0DE46F229823580BE /* SoftDeckAgentUITests-proxy */ = {
+			isa = "PBXContainerItemProxy";
+			containerPortal = 52F96D076EDD4A66F601ADAE;
+			proxyType = 1;
+			remoteGlobalIDString = 73D5BE7286B2CA9305E4E55B;
+			remoteInfo = "SoftDeck Agent";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		E5D6DDB875FD9309A60BC05A /* Debug.xcconfig */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "../../Config/Debug.xcconfig";
+			sourceTree = "<group>";
+		};
+		856394179D5F3999002A010D /* Staging.xcconfig */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "../../Config/Staging.xcconfig";
+			sourceTree = "<group>";
+		};
+		87965219DBDC3C38AAB6F176 /* Release.xcconfig */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "../../Config/Release.xcconfig";
+			sourceTree = "<group>";
+		};
+		F95B7AC3E80BF771680C4BA4 /* Info.plist */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			path = "Resources/Info.plist";
+			sourceTree = "<group>";
+		};
+		CF5881D0446D0B9DEAEA07C9 /* SoftDeck Agent.app */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "SoftDeck Agent.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		549A564055650041A584C538 /* AgentAppDelegate.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "App/AgentAppDelegate.swift";
+			sourceTree = "<group>";
+		};
+		2264882C084BE5FC9731844D /* SoftDeckAgentApp.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "App/SoftDeckAgentApp.swift";
+			sourceTree = "<group>";
+		};
+		69ED47CB0A855ECD973717D7 /* AgentDependencies.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Configuration/AgentDependencies.swift";
+			sourceTree = "<group>";
+		};
+		F43E3BE0F9E2D08B6F02F8CB /* AgentSettingsView.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Settings/AgentSettingsView.swift";
+			sourceTree = "<group>";
+		};
+		E8EE22CE95D7CA21CF5C1BB0 /* AgentMenu.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Status/AgentMenu.swift";
+			sourceTree = "<group>";
+		};
+		0B358E7C456B5AB4CEEA980D /* AgentStatusModel.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Status/AgentStatusModel.swift";
+			sourceTree = "<group>";
+		};
+		25FA8F8A88073463348BDDD1 /* LocalAgentLifecycle.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Services/LocalAgentLifecycle.swift";
+			sourceTree = "<group>";
+		};
+		4B7CDE5234CC4A1F1E9079AD /* Assets.xcassets */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "folder.assetcatalog";
+			path = "Resources/Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		D833AE25AC551234A5BD1837 /* SoftDeckAgentTests.xctest */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "SoftDeckAgentTests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		2E33304F75A18FCDDA3AA181 /* AgentStatusModelTests.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Tests/Unit/AgentStatusModelTests.swift";
+			sourceTree = "<group>";
+		};
+		75876FB349407DA62C360723 /* SoftDeckAgentUITests.xctest */ = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.cfbundle";
+			includeInIndex = 0;
+			path = "SoftDeckAgentUITests.xctest";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		9195A49B9684B1BE50B10E46 /* AgentMenuTests.swift */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "Tests/UI/AgentMenuTests.swift";
+			sourceTree = "<group>";
+		};
+		649328F81F70A5BAF3ED4837 /* Base.xcconfig */ = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.xcconfig";
+			path = "../../Config/Base.xcconfig";
+			sourceTree = "<group>";
+		};
+		3E34F007DDC309F9D30F22C9 /* AgentPreferences.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Configuration/AgentPreferences.swift";
+			sourceTree = "<group>";
+		};
+		EE7C9411F0DB58844F25372E /* AgentServiceViews.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Dashboard/AgentServiceViews.swift";
+			sourceTree = "<group>";
+		};
+		AB302CC2A1F89B07B0E89D00 /* AgentDashboard.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Dashboard/AgentDashboard.swift";
+			sourceTree = "<group>";
+		};
+		6F83008FE4D7A5837FDBEFF8 /* ApplicationRegistryService.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Services/ApplicationRegistryService.swift";
+			sourceTree = "<group>";
+		};
+		BC9A468851B1D089EFE0D931 /* AgentDiagnostics.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Services/AgentDiagnostics.swift";
+			sourceTree = "<group>";
+		};
+		D77A71DBE9D01E677CF53F23 /* AgentCapabilities.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Services/AgentCapabilities.swift";
+			sourceTree = "<group>";
+		};
+		020B8A0ADF37733041927B7F /* AgentPermissions.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Services/AgentPermissions.swift";
+			sourceTree = "<group>";
+		};
+		DF88046EF94E0660E5B2B6E9 /* PrivacyInfo.xcprivacy */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.xml";
+			path = "Resources/PrivacyInfo.xcprivacy";
+			sourceTree = "<group>";
+		};
+		5C0400DFCC38F72B51AF5ABC /* Localizable.xcstrings */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.json.xcstrings";
+			path = "Resources/Localizable.xcstrings";
+			sourceTree = "<group>";
+		};
+		5C14A8CA810AFB2135F5324D /* AgentPairingView.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.swift";
+			path = "Features/Dashboard/AgentPairingView.swift";
+			sourceTree = "<group>";
+		};
+		F0C7FEAF4340A7698CEDC10D /* InfoPlist.xcstrings */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = "text.json.xcstrings";
+			path = "Resources/InfoPlist.xcstrings";
+			sourceTree = "<group>";
+		};
+		01111B9D16C0A6706C7891C9 /* AgentControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Dashboard/AgentControlView.swift"; sourceTree = "<group>"; };
+		08383616D4AB4992894DC601 /* LocalAgentActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/LocalAgentActions.swift"; sourceTree = "<group>"; };
+		181100000000000000000001 /* DesktopResources.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/DesktopResources.swift"; sourceTree = "<group>"; };
+		08383616D4AB4992894DC603 /* LocalAudioActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/LocalAudioActions.swift"; sourceTree = "<group>"; };
+		141000000000000000000001 /* StudioController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioController.swift"; sourceTree = "<group>"; };
+		141000000000000000000002 /* StudioWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioWindow.swift"; sourceTree = "<group>"; };
+		141000000000000000000003 /* StudioDeckPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioDeckPane.swift"; sourceTree = "<group>"; };
+		141000000000000000000004 /* StudioInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioInspector.swift"; sourceTree = "<group>"; };
+		141000000000000000000005 /* StudioLibraryViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioLibraryViews.swift"; sourceTree = "<group>"; };
+		141000000000000000000006 /* StudioWorkflowViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Features/Studio/StudioWorkflowViews.swift"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9ED1A8C1DEDD3176219E1979 /* Frameworks */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				AA5C87E5F16389CAE6402C6B,
+				3895F750095A75DE46C8B61D /* SoftDeckNetworking in Frameworks */,
+				28FBD42013D7315ADDC320B3 /* SoftDeckSecurity in Frameworks */,
+				72C571F1CC30C6F0AEE38293 /* SoftDeckActions in Frameworks */,
+				43FB9BC642997914F10663E6 /* SoftDeckStorage in Frameworks */,
+				152000000000000000000001 /* SoftDeckCloud in Frameworks */,
+				53078FAAE22823043B095CB0,
+				C8596E269E7BA356D8A6A678,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		564A207AB0702B24CAE9AE98 /* Frameworks */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		53B8A2C66FE67791DCBC089A /* Frameworks */ = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F6C14C7427DF53436F4AE04B /* Products */ = {
+			isa = "PBXGroup";
+			children = (
+				CF5881D0446D0B9DEAEA07C9,
+				D833AE25AC551234A5BD1837,
+				75876FB349407DA62C360723,
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		0073186B85AACFDC556785C6 /* Config */ = {
+			isa = "PBXGroup";
+			children = (
+				E5D6DDB875FD9309A60BC05A,
+				856394179D5F3999002A010D,
+				87965219DBDC3C38AAB6F176,
+				649328F81F70A5BAF3ED4837,
+			);
+			name = "Config";
+			sourceTree = "<group>";
+		};
+		A33290287C71F767512F5BD3 /* App */ = {
+			isa = "PBXGroup";
+			children = (
+				549A564055650041A584C538,
+				2264882C084BE5FC9731844D,
+			);
+			name = "App";
+			sourceTree = "<group>";
+		};
+		47BE3D4CC69FE7449118AD66 /* Configuration */ = {
+			isa = "PBXGroup";
+			children = (
+				69ED47CB0A855ECD973717D7,
+			);
+			name = "Configuration";
+			sourceTree = "<group>";
+		};
+		6F158C354497751DB3E37BBC /* Settings */ = {
+			isa = "PBXGroup";
+			children = (
+				F43E3BE0F9E2D08B6F02F8CB,
+			);
+			name = "Settings";
+			sourceTree = "<group>";
+		};
+		2CADD5F5F44DC778E0EEE1F7 /* Status */ = {
+			isa = "PBXGroup";
+			children = (
+				E8EE22CE95D7CA21CF5C1BB0,
+				0B358E7C456B5AB4CEEA980D,
+			);
+			name = "Status";
+			sourceTree = "<group>";
+		};
+		03BF1124EE2F2F7A3A65D2C2 /* Features */ = {
+			isa = "PBXGroup";
+			children = (
+				6F158C354497751DB3E37BBC,
+				2CADD5F5F44DC778E0EEE1F7,
+			);
+			name = "Features";
+			sourceTree = "<group>";
+		};
+		B49E3D2A259D0411A73A99F0 /* Resources */ = {
+			isa = "PBXGroup";
+			children = (
+				4B7CDE5234CC4A1F1E9079AD,
+				F95B7AC3E80BF771680C4BA4,
+			);
+			name = "Resources";
+			sourceTree = "<group>";
+		};
+		D8C3A4CE8B386DA430F12CF5 /* Services */ = {
+			isa = "PBXGroup";
+			children = (
+				25FA8F8A88073463348BDDD1,
+			);
+			name = "Services";
+			sourceTree = "<group>";
+		};
+		F9F7BDCA2B67F0A56D8E066B /* UI */ = {
+			isa = "PBXGroup";
+			children = (
+				9195A49B9684B1BE50B10E46,
+			);
+			name = "UI";
+			sourceTree = "<group>";
+		};
+		EAE58A6694DFC45EEE0B2331 /* Unit */ = {
+			isa = "PBXGroup";
+			children = (
+				2E33304F75A18FCDDA3AA181,
+			);
+			name = "Unit";
+			sourceTree = "<group>";
+		};
+		BFFFCFCD04150DC037C1FE49 /* Tests */ = {
+			isa = "PBXGroup";
+			children = (
+				F9F7BDCA2B67F0A56D8E066B,
+				EAE58A6694DFC45EEE0B2331,
+			);
+			name = "Tests";
+			sourceTree = "<group>";
+		};
+		B21793B482E523D8DC15F1A9 /* Main Group */ = {
+			isa = "PBXGroup";
+			children = (
+				141000000000000000000001,
+				141000000000000000000002,
+				141000000000000000000003,
+				141000000000000000000004,
+				141000000000000000000005,
+				141000000000000000000006,
+				08383616D4AB4992894DC601,
+				181100000000000000000001,
+				08383616D4AB4992894DC603,
+				F0C7FEAF4340A7698CEDC10D,
+				5C14A8CA810AFB2135F5324D,
+				01111B9D16C0A6706C7891C9,
+				5C0400DFCC38F72B51AF5ABC,
+				DF88046EF94E0660E5B2B6E9,
+				020B8A0ADF37733041927B7F,
+				D77A71DBE9D01E677CF53F23,
+				BC9A468851B1D089EFE0D931,
+				6F83008FE4D7A5837FDBEFF8,
+				AB302CC2A1F89B07B0E89D00,
+				EE7C9411F0DB58844F25372E,
+				3E34F007DDC309F9D30F22C9,
+				A33290287C71F767512F5BD3,
+				47BE3D4CC69FE7449118AD66,
+				03BF1124EE2F2F7A3A65D2C2,
+				B49E3D2A259D0411A73A99F0,
+				D8C3A4CE8B386DA430F12CF5,
+				BFFFCFCD04150DC037C1FE49,
+				0073186B85AACFDC556785C6,
+				F6C14C7427DF53436F4AE04B,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		73D5BE7286B2CA9305E4E55B /* SoftDeck Agent */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 50725CD1E377FDB0F2E74B29;
+			buildPhases = (
+				99F000D62D771991737ACE90,
+				9ED1A8C1DEDD3176219E1979,
+				E106F2939176F9379EBC35E0,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "SoftDeck Agent";
+			productName = "SoftDeck Agent";
+			productReference = CF5881D0446D0B9DEAEA07C9;
+			productType = "com.apple.product-type.application";
+			packageProductDependencies = (
+				78B30ED6CA4B13653DD45D24 /* SoftDeckNetworking */,
+				A0A95758F3097CC827C4F2B7 /* SoftDeckSecurity */,
+				3121C9C3D7C34EEE6A1B00C0 /* SoftDeckActions */,
+				027704E6112DCE3FEC9AA209 /* SoftDeckStorage */,
+				152000000000000000000002 /* SoftDeckCloud */,
+				3A892BC880C3CB901522B8AC,
+				2973E559756556D8DDA0D248,
+				A98A3B27297DCDA53C1F030A,
+			);
+		};
+		04351C584D77B547EDA11584 /* SoftDeckAgentTests */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 9D47CAB35375F58BFE390BCA;
+			buildPhases = (
+				5E9F44CA173AEBA828F94D1B,
+				564A207AB0702B24CAE9AE98,
+				934137BC843EA37919CB2F1A,
+			);
+			buildRules = ();
+			dependencies = (
+				3E831875B1F4FA82C97CF7BE,
+			);
+			name = "SoftDeckAgentTests";
+			productName = "SoftDeckAgentTests";
+			productReference = D833AE25AC551234A5BD1837;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		767CD560B9643046521B4ABE /* SoftDeckAgentUITests */ = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = 2E8B5BF512B04A5D813D6E33;
+			buildPhases = (
+				E85316229292F1F40B0E6255,
+				53B8A2C66FE67791DCBC089A,
+				2D9427C5876CD7AA47C72647,
+			);
+			buildRules = ();
+			dependencies = (
+				A6B1F4F9600BD7E9127F8B6A,
+			);
+			name = "SoftDeckAgentUITests";
+			productName = "SoftDeckAgentUITests";
+			productReference = 75876FB349407DA62C360723;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		52F96D076EDD4A66F601ADAE /* Project object */ = {
+			isa = "PBXProject";
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = "1640";
+				LastUpgradeCheck = "1640";
+				TargetAttributes = {
+					73D5BE7286B2CA9305E4E55B = {
+						CreatedOnToolsVersion = "16.4";
+					};
+					04351C584D77B547EDA11584 = {
+						CreatedOnToolsVersion = "16.4";
+						TestTargetID = 73D5BE7286B2CA9305E4E55B;
+					};
+					767CD560B9643046521B4ABE = {
+						CreatedOnToolsVersion = "16.4";
+						TestTargetID = 73D5BE7286B2CA9305E4E55B;
+					};
+				};
+			};
+			buildConfigurationList = 1FDD002B23CDB78AD31C4BAE;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"vi",
+				"Base",
+			);
+			mainGroup = B21793B482E523D8DC15F1A9;
+			packageReferences = (
+				273F1B550710B3EEB9A6489C /* SoftDeckNetworking */,
+				401D8ACEE359052D72DFBB1E /* SoftDeckSecurity */,
+				8F7C88CC4B534B77531C49E5 /* SoftDeckActions */,
+				A86CE7517309B404CB828C23 /* SoftDeckStorage */,
+				152000000000000000000003 /* SoftDeckCloud */,
+				F0322A479DE2C2E3FB85BCBE,
+				5FD75F5BEAB78178162BF414,
+				52D13ED98E0F311F26E75BCC,
+			);
+			productRefGroup = F6C14C7427DF53436F4AE04B;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				73D5BE7286B2CA9305E4E55B,
+				04351C584D77B547EDA11584,
+				767CD560B9643046521B4ABE,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E106F2939176F9379EBC35E0 /* Resources */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				6212B44FA969E8D688E866BA,
+				5B050A81223A8B1B5F1BA038,
+				8E9302BD493ED01417962A86,
+				C696015B4C836ECD2E21B8CC,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		934137BC843EA37919CB2F1A /* Resources */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2D9427C5876CD7AA47C72647 /* Resources */ = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		99F000D62D771991737ACE90 /* Sources */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				142000000000000000000001,
+				142000000000000000000002,
+				142000000000000000000003,
+				142000000000000000000004,
+				142000000000000000000005,
+				142000000000000000000006,
+				08383616D4AB4992894DC602,
+				181100000000000000000002,
+				08383616D4AB4992894DC604,
+				D46E9E2DA7CCF65CDB1512C2,
+				B642B535EB2F0D02AC7A3F59,
+				71DF5279C07129E1BDAFB8C5,
+				815D14C6B0757F933590B872,
+				5371B95473EE3422F3E51721,
+				C332AE5ACFCEAAF5EF875D1C,
+				B6B190BB4A6C1B886CC81A10,
+				E604C32D01C0F567A48DE109,
+				C4E0B84AE90B5894601970A8,
+				44FB5267D7C20CDDDD31D48D,
+				82DB215F7A86E02AE5973FA9,
+				E6C77F53C70585BCE10762AB,
+				8989B94211C8B61052E00DD0,
+				878E3985F3C6A26EF216849C,
+				E5BAD5AD13C61CC4384BDBA5,
+				F9C0C26F67F2E4A65CFE7428,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E9F44CA173AEBA828F94D1B /* Sources */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				7342A5EDD9F0B066B1019458,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E85316229292F1F40B0E6255 /* Sources */ = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				454FAC73FA544FC66EA8BBBC,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3E831875B1F4FA82C97CF7BE /* SoftDeck Agent */ = {
+			isa = "PBXTargetDependency";
+			target = 73D5BE7286B2CA9305E4E55B;
+			targetProxy = EFF53C9D86C5410727789DF4;
+		};
+		A6B1F4F9600BD7E9127F8B6A /* SoftDeck Agent */ = {
+			isa = "PBXTargetDependency";
+			target = 73D5BE7286B2CA9305E4E55B;
+			targetProxy = 5DFDA6F0DE46F229823580BE;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5C265C2ED2A867EE96D1AFE7 /* Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "SoftDeck Agent";
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_AGENT_DISPLAY_NAME)";
+				INFOPLIST_FILE = "Resources/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				PRODUCT_MODULE_NAME = "SoftDeckAgent";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = "Debug";
+		};
+		D35EC3673E4EC08B7A73C480 /* Staging */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "SoftDeck Agent";
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_AGENT_DISPLAY_NAME)";
+				INFOPLIST_FILE = "Resources/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				PRODUCT_MODULE_NAME = "SoftDeckAgent";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = "Staging";
+		};
+		D3EBC10F983590AC7D579CE5 /* Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "SoftDeck Agent";
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_AGENT_DISPLAY_NAME)";
+				INFOPLIST_FILE = "Resources/Info.plist";
+				GENERATE_INFOPLIST_FILE = "NO";
+				PRODUCT_MODULE_NAME = "SoftDeckAgent";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+			};
+			name = "Release";
+		};
+		811D2C889734919A38C1CD88 /* Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentTests";
+				PRODUCT_NAME = "SoftDeckAgentTests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck Agent.app/Contents/MacOS/SoftDeck Agent";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = "Debug";
+		};
+		076349115C1E3433E8981BFC /* Staging */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentTests";
+				PRODUCT_NAME = "SoftDeckAgentTests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck Agent.app/Contents/MacOS/SoftDeck Agent";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = "Staging";
+		};
+		5FDB0E10B53814D0C32D50F8 /* Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentTests";
+				PRODUCT_NAME = "SoftDeckAgentTests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck Agent.app/Contents/MacOS/SoftDeck Agent";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+			};
+			name = "Release";
+		};
+		4766438EBCFA4327F9C59A30 /* Debug */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentUITests";
+				PRODUCT_NAME = "SoftDeckAgentUITests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_TARGET_NAME = "SoftDeck Agent";
+			};
+			name = "Debug";
+		};
+		A954CE04B213DE3CD4869A90 /* Staging */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentUITests";
+				PRODUCT_NAME = "SoftDeckAgentUITests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_TARGET_NAME = "SoftDeck Agent";
+			};
+			name = "Staging";
+		};
+		3FC9D4EB2DBC875C6AF3CE9F /* Release */ = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_AGENT_BUNDLE_IDENTIFIER).SoftDeckAgentUITests";
+				PRODUCT_NAME = "SoftDeckAgentUITests";
+				GENERATE_INFOPLIST_FILE = "YES";
+				TEST_TARGET_NAME = "SoftDeck Agent";
+			};
+			name = "Release";
+		};
+		443E1174B749B8301B079799 /* Debug */ = {
+			isa = "XCBuildConfiguration";
+			baseConfigurationReference = E5D6DDB875FD9309A60BC05A;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				SDKROOT = "macosx";
+				SUPPORTED_PLATFORMS = "macosx";
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+			};
+			name = "Debug";
+		};
+		EC8F31C4B18AA207B3D15ACF /* Staging */ = {
+			isa = "XCBuildConfiguration";
+			baseConfigurationReference = 856394179D5F3999002A010D;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				SDKROOT = "macosx";
+				SUPPORTED_PLATFORMS = "macosx";
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+			};
+			name = "Staging";
+		};
+		4552D26B3CFCB4476132ABCB /* Release */ = {
+			isa = "XCBuildConfiguration";
+			baseConfigurationReference = 87965219DBDC3C38AAB6F176;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				SDKROOT = "macosx";
+				SUPPORTED_PLATFORMS = "macosx";
+				MACOSX_DEPLOYMENT_TARGET = "14.0";
+			};
+			name = "Release";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		50725CD1E377FDB0F2E74B29 /* SoftDeck Agent-configs */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				5C265C2ED2A867EE96D1AFE7,
+				D35EC3673E4EC08B7A73C480,
+				D3EBC10F983590AC7D579CE5,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		9D47CAB35375F58BFE390BCA /* SoftDeckAgentTests-configs */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				811D2C889734919A38C1CD88,
+				076349115C1E3433E8981BFC,
+				5FDB0E10B53814D0C32D50F8,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		2E8B5BF512B04A5D813D6E33 /* SoftDeckAgentUITests-configs */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				4766438EBCFA4327F9C59A30,
+				A954CE04B213DE3CD4869A90,
+				3FC9D4EB2DBC875C6AF3CE9F,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		1FDD002B23CDB78AD31C4BAE /* project-configs */ = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				443E1174B749B8301B079799,
+				EC8F31C4B18AA207B3D15ACF,
+				4552D26B3CFCB4476132ABCB,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		F0322A479DE2C2E3FB85BCBE /* SoftDeckCore */ = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = "../../Packages/SoftDeckCore";
+		};
+		5FD75F5BEAB78178162BF414 /* SoftDeckModels */ = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = "../../Packages/SoftDeckModels";
+		};
+		52D13ED98E0F311F26E75BCC /* SoftDeckDesignSystem */ = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = "../../Packages/SoftDeckDesignSystem";
+		};
+		A86CE7517309B404CB828C23 /* SoftDeckStorage */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Packages/SoftDeckStorage";
+		};
+		152000000000000000000003 /* SoftDeckCloud */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Packages/SoftDeckCloud";
+		};
+		8F7C88CC4B534B77531C49E5 /* SoftDeckActions */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Packages/SoftDeckActions";
+		};
+		401D8ACEE359052D72DFBB1E /* SoftDeckSecurity */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Packages/SoftDeckSecurity";
+		};
+		273F1B550710B3EEB9A6489C /* SoftDeckNetworking */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../../Packages/SoftDeckNetworking";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3A892BC880C3CB901522B8AC /* SoftDeckCore */ = {
+			isa = "XCSwiftPackageProductDependency";
+			package = F0322A479DE2C2E3FB85BCBE;
+			productName = "SoftDeckCore";
+		};
+		2973E559756556D8DDA0D248 /* SoftDeckModels */ = {
+			isa = "XCSwiftPackageProductDependency";
+			package = 5FD75F5BEAB78178162BF414;
+			productName = "SoftDeckModels";
+		};
+		A98A3B27297DCDA53C1F030A /* SoftDeckDesignSystem */ = {
+			isa = "XCSwiftPackageProductDependency";
+			package = 52D13ED98E0F311F26E75BCC;
+			productName = "SoftDeckDesignSystem";
+		};
+		027704E6112DCE3FEC9AA209 /* SoftDeckStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A86CE7517309B404CB828C23;
+			productName = SoftDeckStorage;
+		};
+		152000000000000000000002 /* SoftDeckCloud */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 152000000000000000000003;
+			productName = SoftDeckCloud;
+		};
+		3121C9C3D7C34EEE6A1B00C0 /* SoftDeckActions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8F7C88CC4B534B77531C49E5;
+			productName = SoftDeckActions;
+		};
+		A0A95758F3097CC827C4F2B7 /* SoftDeckSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 401D8ACEE359052D72DFBB1E;
+			productName = SoftDeckSecurity;
+		};
+		78B30ED6CA4B13653DD45D24 /* SoftDeckNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 273F1B550710B3EEB9A6489C;
+			productName = SoftDeckNetworking;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 52F96D076EDD4A66F601ADAE /* Project object */;
+}

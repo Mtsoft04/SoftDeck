@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.SoftDeck" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111518</item>
+        <item name="android:colorAccent">#76E1C6</item>
+    </style>
+</resources>

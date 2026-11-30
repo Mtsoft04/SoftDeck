@@ -1,0 +1,27 @@
+# SoftDeck plugins
+
+Open **Settings → Plugins** on iOS to install, review and manage plugins. A new package is disabled until you choose its permissions.
+
+- [Architecture](ARCHITECTURE.md)
+- [Plugin SDK contracts](PLUGIN_SDK.md)
+- [Manifest specification](MANIFEST_SPECIFICATION.md)
+- [Package format](PACKAGE_FORMAT.md)
+- [Plugin lifecycle](PLUGIN_LIFECYCLE.md)
+- [Plugin runtime](PLUGIN_RUNTIME.md)
+- [Action definitions](ACTION_DEFINITIONS.md)
+- [Configuration schema](CONFIGURATION_SCHEMA.md)
+- [Permissions](PERMISSIONS.md)
+- [Trust model](TRUST_MODEL.md)
+- [Signature verification](SIGNATURE_VERIFICATION.md)
+- [Dependencies](DEPENDENCIES.md)
+- [Compatibility](COMPATIBILITY.md)
+- [Plugin storage](STORAGE.md)
+- [Event system](EVENT_SYSTEM.md)
+- [Installation](INSTALLATION.md)
+- [Updates and rollback](UPDATES_AND_ROLLBACK.md)
+- [Developer guide](DEVELOPER_GUIDE.md)
+- [Example plugins](EXAMPLE_PLUGINS.md)
+- [Security threat model](SECURITY_THREAT_MODEL.md)
+- [App Store considerations](APP_STORE_CONSIDERATIONS.md)
+- [Verification](TESTING.md)
+- [Phase 13 report](../PHASE_13_REPORT.md)

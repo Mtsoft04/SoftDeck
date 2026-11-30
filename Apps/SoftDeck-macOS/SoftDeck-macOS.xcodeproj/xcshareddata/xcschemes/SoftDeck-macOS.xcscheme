@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme LastUpgradeVersion="1640" version="1.7">
+   <BuildAction parallelizeBuildables="YES" buildImplicitDependencies="YES">
+      <BuildActionEntries>
+         <BuildActionEntry buildForTesting="YES" buildForRunning="YES" buildForProfiling="YES" buildForArchiving="YES" buildForAnalyzing="YES">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="73D5BE7286B2CA9305E4E55B" BuildableName="SoftDeck Agent.app" BlueprintName="SoftDeck Agent" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+         </BuildActionEntry>
+         <BuildActionEntry buildForTesting="YES" buildForRunning="NO" buildForProfiling="NO" buildForArchiving="NO" buildForAnalyzing="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="04351C584D77B547EDA11584" BuildableName="SoftDeckAgentTests.xctest" BlueprintName="SoftDeckAgentTests" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+         </BuildActionEntry>
+         <BuildActionEntry buildForTesting="YES" buildForRunning="NO" buildForProfiling="NO" buildForArchiving="NO" buildForAnalyzing="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="767CD560B9643046521B4ABE" BuildableName="SoftDeckAgentUITests.xctest" BlueprintName="SoftDeckAgentUITests" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+         </BuildActionEntry>
+      </BuildActionEntries>
+   </BuildAction>
+   <TestAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" shouldUseLaunchSchemeArgsEnv="YES">
+      <Testables>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="04351C584D77B547EDA11584" BuildableName="SoftDeckAgentTests.xctest" BlueprintName="SoftDeckAgentTests" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+         </TestableReference>
+         <TestableReference skipped="NO">
+            <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="767CD560B9643046521B4ABE" BuildableName="SoftDeckAgentUITests.xctest" BlueprintName="SoftDeckAgentUITests" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+         </TestableReference>
+      </Testables>
+      <MacroExpansion>
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="73D5BE7286B2CA9305E4E55B" BuildableName="SoftDeck Agent.app" BlueprintName="SoftDeck Agent" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+      </MacroExpansion>
+   </TestAction>
+   <LaunchAction buildConfiguration="Debug" selectedDebuggerIdentifier="Xcode.DebuggerFoundation.Debugger.LLDB" selectedLauncherIdentifier="Xcode.DebuggerFoundation.Launcher.LLDB" launchStyle="0" useCustomWorkingDirectory="NO" ignoresPersistentStateOnLaunch="NO" debugDocumentVersioning="YES" allowLocationSimulation="YES">
+      <BuildableProductRunnable runnableDebuggingMode="0">
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="73D5BE7286B2CA9305E4E55B" BuildableName="SoftDeck Agent.app" BlueprintName="SoftDeck Agent" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+      </BuildableProductRunnable>
+   </LaunchAction>
+   <ProfileAction buildConfiguration="Release" shouldUseLaunchSchemeArgsEnv="YES" useCustomWorkingDirectory="NO" debugDocumentVersioning="YES">
+      <BuildableProductRunnable runnableDebuggingMode="0">
+         <BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="73D5BE7286B2CA9305E4E55B" BuildableName="SoftDeck Agent.app" BlueprintName="SoftDeck Agent" ReferencedContainer="container:SoftDeck-macOS.xcodeproj" />
+      </BuildableProductRunnable>
+   </ProfileAction>
+   <AnalyzeAction buildConfiguration="Debug" />
+   <ArchiveAction buildConfiguration="Release" revealArchiveInOrganizer="YES" />
+</Scheme>

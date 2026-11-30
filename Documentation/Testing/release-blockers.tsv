@@ -1,0 +1,7 @@
+id	status	evidence required	evidence reference
+LAN	open	Authenticated physical iPhone to Mac on this release, including authorization and revocation
+HTTP	open	Verify public-address policy against the transport actually used before claiming private-network exclusion
+CLOUD	open	Authorized development project RLS, backup restore and delayed acknowledgement verification
+WINDOWS	open	Independent ARM64 and x64 runtime, installer and signing evidence
+PRIVACY	open	Review provider data retention, platform disclosures and release signing on real devices
+PERFORMANCE	open	Device latency, idle CPU, memory and soak evidence

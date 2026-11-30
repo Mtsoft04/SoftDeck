@@ -1,0 +1,25 @@
+# Profiles and folders
+
+Open **Profiles** to organize Decks and create nested Folders. Open **Deck** to switch Profiles, navigate your folders or edit a Deck. Open **Profiles → More → Profile Switching** to configure automatic rules.
+
+- [Accessibility](ACCESSIBILITY.md)
+- [Application context protocol](APPLICATION_CONTEXT_PROTOCOL.md)
+- [Application mapping](APPLICATION_MAPPING.md)
+- [Deck management](DECK_MANAGEMENT.md)
+- [Device assignments](DEVICE_ASSIGNMENTS.md)
+- [Folder hierarchy](FOLDER_HIERARCHY.md)
+- [Folder navigation](FOLDER_NAVIGATION.md)
+- [Profile import and export](IMPORT_EXPORT_FORMAT.md)
+- [Navigation actions](NAVIGATION_ACTIONS.md)
+- [Persistence and migration](PERSISTENCE_AND_MIGRATION.md)
+- [Privacy](PRIVACY.md)
+- [Profile architecture](PROFILE_ARCHITECTURE.md)
+- [Profile data model](PROFILE_DATA_MODEL.md)
+- [Profile duplication](PROFILE_DUPLICATION.md)
+- [Profile management](PROFILE_MANAGEMENT.md)
+- [Profile switching](PROFILE_SWITCHING.md)
+- [Security](SECURITY.md)
+- [Switching rule engine](SWITCHING_RULE_ENGINE.md)
+- [Templates](TEMPLATES.md)
+- [Testing](TESTING.md)
+- [Phase 10 implementation report](../PHASE_10_REPORT.md)

@@ -1,0 +1,3 @@
+# iOS device signing
+
+An unsigned IPA needs a valid signing and provisioning workflow before ordinary device installation. For an owned device, use Xcode automatic development signing with a selected team and authorized device. A Personal Team can support limited local development and short-lived provisioning. Entitlements and capabilities depend on the team, device and profile. An expired or incompatible profile requires a compatible rebuild and signing operation. [Apple development provisioning](https://developer.apple.com/help/account/provisioning-profiles/create-a-development-provisioning-profile/).

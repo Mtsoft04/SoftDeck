@@ -1,0 +1,160 @@
+[
+  {
+    "name": "Developer",
+    "symbol": "chevron.left.forwardslash.chevron.right",
+    "tiles": [
+      {
+        "title": "VS Code",
+        "symbol": "chevron.left.forwardslash.chevron.right",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Terminal",
+        "symbol": "terminal",
+        "action": "launchApplication"
+      },
+      {
+        "title": "GitHub",
+        "symbol": "arrow.triangle.branch",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Run",
+        "symbol": "play",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Git Pull",
+        "symbol": "arrow.down.circle",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Database",
+        "symbol": "cylinder",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Browser",
+        "symbol": "globe",
+        "action": "launchApplication"
+      },
+      {
+        "title": "AI Assistant",
+        "symbol": "sparkles",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Docker",
+        "symbol": "shippingbox",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Screenshot",
+        "symbol": "camera",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Volume",
+        "symbol": "speaker.wave.2",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Lock Mac",
+        "symbol": "lock",
+        "action": "keyboardShortcut"
+      }
+    ]
+  },
+  {
+    "name": "Media",
+    "symbol": "play.rectangle",
+    "tiles": [
+      {
+        "title": "Play",
+        "symbol": "play",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Pause",
+        "symbol": "pause",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Previous",
+        "symbol": "backward.end",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Next",
+        "symbol": "forward.end",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Volume Up",
+        "symbol": "speaker.wave.3",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Volume Down",
+        "symbol": "speaker.wave.1",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Mute",
+        "symbol": "speaker.slash",
+        "action": "keyboardShortcut"
+      },
+      {
+        "title": "Music",
+        "symbol": "music.note",
+        "action": "launchApplication"
+      }
+    ]
+  },
+  {
+    "name": "Office",
+    "symbol": "briefcase",
+    "tiles": [
+      {
+        "title": "Mail",
+        "symbol": "envelope",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Calendar",
+        "symbol": "calendar",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Notes",
+        "symbol": "note.text",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Meeting",
+        "symbol": "video",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Files",
+        "symbol": "folder",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Calculator",
+        "symbol": "plus.forwardslash.minus",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Timer",
+        "symbol": "timer",
+        "action": "launchApplication"
+      },
+      {
+        "title": "Lock Mac",
+        "symbol": "lock",
+        "action": "keyboardShortcut"
+      }
+    ]
+  }
+]

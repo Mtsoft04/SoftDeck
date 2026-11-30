@@ -1,0 +1,3 @@
+# Action threat model
+
+A paired device and a hostile network client could attempt to reuse a session or request a native side effect. Phase 07 validates transport proof and trust, and its method allowlist excludes all native execution. The default-deny registry remains a separate guard. Local inputs use a current catalog selection or bounded percentage. Duplicate requests are bounded, and the Mac operator can stop current and queued work. A locally replaced application bundle and uncooperative platform calls remain operating-system trust and cancellation limits. History retains only sanitized outcome metadata.

@@ -1,0 +1,7 @@
+{
+  "version": {"major": 1, "minor": 0},
+  "id": "03000000-0000-4000-8000-000000000001",
+  "session": "03000000-0000-4000-8000-000000000002",
+  "timestamp": 817344000,
+  "payload": {"request": {"method": "system.ping"}}
+}

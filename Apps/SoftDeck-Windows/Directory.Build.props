@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <_VersionSource>$([System.IO.File]::ReadAllText('$(MSBuildThisFileDirectory)../../Config/Version.xcconfig'))</_VersionSource>
+    <Version>$([System.Text.RegularExpressions.Regex]::Replace('$(_VersionSource)', '(?s).*?MARKETING_VERSION *= *([0-9.]+).*', '$1'))</Version>
+    <ReleaseBuild>$([System.Text.RegularExpressions.Regex]::Replace('$(_VersionSource)', '(?s).*?CURRENT_PROJECT_VERSION *= *([0-9]+).*', '$1'))</ReleaseBuild>
+    <AssemblyVersion>$(Version).0</AssemblyVersion>
+    <FileVersion>$(Version).$(ReleaseBuild)</FileVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+</Project>

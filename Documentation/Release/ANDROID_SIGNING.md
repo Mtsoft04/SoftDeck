@@ -1,0 +1,5 @@
+# Android signing
+
+Set `SOFTDECK_ANDROID_KEYSTORE`, `SOFTDECK_ANDROID_STORE_PASSWORD`, `SOFTDECK_ANDROID_KEY_ALIAS` and `SOFTDECK_ANDROID_KEY_PASSWORD` together in a local session or authorized CI secret store. The ignored `Config/AndroidSigning.local.properties` file can supply the same four keys. Point `SOFTDECK_ANDROID_SIGNING_PROPERTIES` to a protected external properties file if preferred. Environment values take precedence. Set an absolute keystore path. Store the keystore outside the repository and preserve an encrypted backup. Reuse the same release certificate on upgrades. A maintainer can provision a first identity interactively using Android Studio's Generate Signed Bundle/APK workflow and the organization's key custody process.
+
+With no release identity, the pipeline produces explicitly unsigned Release APK and AAB files plus a development-signed Debug APK with a separate package ID. Verify the APK with `apksigner verify --verbose --print-certs`. [Android app signing](https://developer.android.com/studio/publish/app-signing).

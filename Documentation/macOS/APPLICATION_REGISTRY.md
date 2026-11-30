@@ -1,0 +1,5 @@
+# Application registry
+
+The actor scans /Applications, /System/Applications and ~/Applications plus one accessible subfolder level. It skips hidden entries, symbolic links and nested application package traversal. The scanner reads Bundle metadata and only accepts APPL packages. Version, category and executable architecture may be absent. The path identifies an installation locally. Multiple installations with the same bundle ID remain visible and lookup prefers the first by configured root order and sorted path.
+
+The browser sorts localized names, searches names and bundle identifiers, supports a Running filter and displays icons through a bounded AppKit cache. Running state is based on installed bundle URLs present in NSWorkspace snapshots. The monitor starts and stops with Agent services. Apps launched from unscanned locations and helper processes can be absent. The Agent records no activity history. [NSWorkspace running applications](https://developer.apple.com/documentation/appkit/nsworkspace/runningapplications)

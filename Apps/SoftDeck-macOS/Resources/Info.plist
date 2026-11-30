@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>$(SOFTDECK_DISPLAY_NAME)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>SoftDeckDiagnosticsEnabled</key>
+	<string>$(SOFTDECK_DIAGNOSTICS_ENABLED)</string>
+	<key>SoftDeckEnvironment</key>
+	<string>$(SOFTDECK_ENVIRONMENT)</string>
+	<key>SoftDeckLogLevel</key>
+	<string>$(SOFTDECK_LOG_LEVEL)</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Find nearby SoftDeck devices, pair them securely, and connect to trusted devices.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_softdeck._tcp</string>
+		<string>_softdeck-ws._tcp</string>
+	</array>
+    <key>UTImportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key>
+            <string>com.softmanh.softdeck.deck</string>
+            <key>UTTypeDescription</key>
+            <string>SoftDeck Deck</string>
+            <key>UTTypeConformsTo</key>
+            <array><string>public.json</string><string>public.content</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><string>softdeck</string></dict>
+        </dict>
+        <dict>
+            <key>UTTypeIdentifier</key>
+            <string>com.softmanh.softdeck.plugin</string>
+            <key>UTTypeDescription</key>
+            <string>SoftDeck Plugin</string>
+            <key>UTTypeConformsTo</key>
+            <array><string>public.json</string></array>
+            <key>UTTypeTagSpecification</key>
+            <dict><key>public.filename-extension</key><string>softdeckplugin</string></dict>
+        </dict>
+    </array>
+</dict>
+</plist>

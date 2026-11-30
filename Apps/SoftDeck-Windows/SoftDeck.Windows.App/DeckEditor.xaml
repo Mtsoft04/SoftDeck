@@ -1,0 +1,42 @@
+<Window x:Class="SoftDeck.Windows.App.DeckEditor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SoftDeck Deck Editor" Width="900" Height="650" MinWidth="625" MinHeight="475"
+        WindowStartupLocation="CenterOwner">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="18">
+            <ComboBox x:Name="Decks" DisplayMemberPath="Name" SelectionChanged="SelectDeck"
+                      AutomationProperties.Name="Deck" />
+            <WrapPanel Margin="0,8,0,8">
+                <Button x:Name="CreateButton" Click="Create" />
+                <Button x:Name="DeleteButton" Click="DeleteDeck" />
+                <Button x:Name="PublishButton" Click="Publish" />
+                <Button x:Name="WithdrawButton" Click="Withdraw" />
+            </WrapPanel>
+            <TextBlock x:Name="Publication" TextWrapping="Wrap" />
+            <StackPanel x:Name="Editor" Margin="0,8,0,0">
+                <TextBlock x:Name="LayoutLabel" FontWeight="SemiBold" />
+                <WrapPanel Margin="0,5,0,8" Orientation="Horizontal">
+                    <TextBox x:Name="DeckName" Width="190" AutomationProperties.Name="Deck name" />
+                    <TextBox x:Name="RowCount" Width="43" Margin="8,0,0,0" AutomationProperties.Name="Rows" />
+                    <TextBox x:Name="ColumnCount" Width="43" Margin="8,0,0,0" AutomationProperties.Name="Columns" />
+                    <Button x:Name="LayoutButton" Click="SaveLayout" />
+                </WrapPanel>
+                <UniformGrid x:Name="Board" />
+                <StackPanel x:Name="TileEditor" Margin="0,12,0,0">
+                    <TextBlock x:Name="SlotLabel" FontWeight="SemiBold" />
+                    <TextBox x:Name="TileName" Margin="0,5,0,5" AutomationProperties.Name="Button title" />
+                    <ComboBox x:Name="Resource" DisplayMemberPath="Name" SelectionChanged="SelectResource"
+                              AutomationProperties.Name="Shared resource" />
+                    <ComboBox x:Name="Mode" Margin="0,5,0,0" AutomationProperties.Name="Launch mode" />
+                    <WrapPanel Margin="0,6,0,0">
+                        <Button x:Name="SaveTileButton" Click="SaveTile" />
+                        <Button x:Name="ClearTileButton" Click="ClearTile" />
+                    </WrapPanel>
+                </StackPanel>
+            </StackPanel>
+            <TextBlock x:Name="Result" TextWrapping="Wrap" Margin="0,10,0,0"
+                       AutomationProperties.LiveSetting="Polite" />
+        </StackPanel>
+    </ScrollViewer>
+</Window>

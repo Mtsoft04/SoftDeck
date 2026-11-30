@@ -1,0 +1,7 @@
+# Windows resource execution
+
+A running Windows Agent opens selected files, folders, HTTP(S) sites and explicitly registered executables from Resource Library. It uses the Windows Shell with the current user's privileges. Reveal uses the Windows Shell to select the registered item in Explorer. A registered drive root opens directly. [Shell item selection](https://learn.microsoft.com/en-us/windows/win32/api/shlobj_core/nf-shlobj_core-shopenfolderandselectitems). Executable changes invalidate the recorded SHA-256 and require relinking. Reparse points and unapproved file types are rejected. [Microsoft UseShellExecute](https://learn.microsoft.com/en-us/dotnet/fundamentals/runtime-libraries/system-diagnostics-processstartinfo-useshellexecute).
+
+Mobile access requires local pairing, an enabled LAN listener and explicit sharing on the registered item. Relinking preserves the resource ID and resets sharing. The mobile catalog contains the ID, owner, name, type, supported modes and current validation state. Resource locators stay in the local registry.
+
+Windows 11 ARM64 previously opened a registered TXT in Notepad through the local library. Both physical phones have since passed pairing and a resource command against the Windows Core protocol running on macOS with a test launch handler. The native Windows mobile-to-Shell path still needs verification in the Windows VM. [Windows LAN control](../Windows/WEBSOCKET_SERVER.md).

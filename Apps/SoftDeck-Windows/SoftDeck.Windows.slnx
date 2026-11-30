@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SoftDeck.Windows.Core/SoftDeck.Windows.Core.csproj" />
+  <Project Path="SoftDeck.Windows.App/SoftDeck.Windows.App.csproj" />
+  <Project Path="SoftDeck.Windows.Tests/SoftDeck.Windows.Tests.csproj" />
+</Solution>

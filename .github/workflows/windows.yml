@@ -1,0 +1,85 @@
+name: SoftDeck Windows build
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version from Config/Version.xcconfig
+        required: true
+        default: "1.0.0"
+  pull_request:
+    paths:
+      - "Apps/SoftDeck-Windows/**"
+      - "Config/Version.xcconfig"
+      - "Scripts/package-windows.ps1"
+      - "Packages/SoftDeckNetworking/Tests/SoftDeckNetworkingTests/Fixtures/windows-control-*"
+      - "Packages/SoftDeckCloud/Tests/SoftDeckCloudTests/Fixtures/windows-backup.json"
+      - "Documentation/Windows/VM_TESTING.md"
+      - "Scripts/*windows*.sh"
+      - "Scripts/verify-artifacts.sh"
+      - ".github/workflows/windows.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        architecture: [arm64, x64]
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - uses: actions/setup-dotnet@26b0ec14cb23fa6904739307f278c14f94c95bf1 # v5
+        with:
+          dotnet-version: "10.0.x"
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.13"
+      - name: Portable contracts and lifecycle
+        shell: bash
+        run: Scripts/test-windows.sh
+      - name: Publish and verify self-contained build
+        shell: bash
+        env:
+          SOFTDECK_ARCHITECTURE: ${{ matrix.architecture }}
+        run: |
+          Scripts/build-windows.sh "$SOFTDECK_ARCHITECTURE" Release
+          Scripts/package-windows.sh "$SOFTDECK_ARCHITECTURE"
+      - name: Install verified Inno Setup compiler
+        if: github.event_name == 'workflow_dispatch'
+        shell: pwsh
+        run: |
+          $installer = Join-Path $env:RUNNER_TEMP 'innosetup-6.7.4.exe'
+          Invoke-WebRequest https://github.com/jrsoftware/issrc/releases/download/is-6_7_4/innosetup-6.7.4.exe -OutFile $installer
+          $signature = Get-AuthenticodeSignature $installer
+          if ($signature.Status -ne 'Valid' -or $signature.SignerCertificate.Subject -notmatch 'Pyrsys B\.V\.') {
+            throw 'Unexpected Inno Setup publisher or signature.'
+          }
+          $directory = Join-Path $env:RUNNER_TEMP 'inno'
+          $process = Start-Process $installer -ArgumentList '/VERYSILENT','/SUPPRESSMSGBOXES','/NORESTART',"/DIR=$directory" -Wait -PassThru
+          if ($process.ExitCode -ne 0 -or !(Test-Path (Join-Path $directory 'ISCC.exe'))) { throw 'Inno Setup installation failed.' }
+          "SOFTDECK_ISCC=$(Join-Path $directory 'ISCC.exe')" >> $env:GITHUB_ENV
+      - name: Compile and verify Setup EXE
+        if: github.event_name == 'workflow_dispatch'
+        shell: pwsh
+        env:
+          REQUESTED_VERSION: ${{ inputs.version }}
+          TARGET_RID: ${{ matrix.architecture }}
+        run: Scripts/package-windows.ps1 -Architecture $env:TARGET_RID -Version $env:REQUESTED_VERSION -Compiler $env:SOFTDECK_ISCC
+      - name: Upload installers
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: softdeck-windows-${{ inputs.version }}-${{ matrix.architecture }}-setup
+          path: dist/windows-${{ matrix.architecture }}/installer/*
+          if-no-files-found: error
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: softdeck-windows-${{ matrix.architecture }}
+          path: |
+            dist/windows-${{ matrix.architecture }}/*.zip
+            dist/windows-${{ matrix.architecture }}/*.sha256
+          if-no-files-found: error

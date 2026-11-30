@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../SoftDeck.Windows.Core/SoftDeck.Windows.Core.csproj" />
+    <None Include="../../../Packages/SoftDeckNetworking/Tests/SoftDeckNetworkingTests/Fixtures/windows-control-*" Link="Fixtures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../../Packages/SoftDeckCloud/Tests/SoftDeckCloudTests/Fixtures/windows-backup.json" Link="Fixtures/windows-backup.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

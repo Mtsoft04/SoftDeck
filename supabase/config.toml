@@ -1,0 +1,14 @@
+project_id = "softdeck-cloud"
+
+[api]
+enabled = true
+schemas = ["public"]
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:54321"
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = true

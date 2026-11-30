@@ -1,0 +1,50 @@
+# macOS metadata
+.DS_Store
+.AppleDouble/
+
+# Xcode and Swift Package Manager output
+.build/
+.build-cache/
+DerivedData/
+build/
+*.xcresult/
+*.xcuserstate
+xcuserdata/
+*.xcarchive/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Local overrides and credentials
+.env
+.env.*
+!.env.example
+Config/Local.xcconfig
+Config/*.local.xcconfig
+Config/AndroidSigning.local.properties
+*.mobileprovision
+*.provisionprofile
+*.p12
+*.p8
+*.pem
+*.key
+
+# Windows build and distribution outputs
+**/bin/
+**/obj/
+dist/
+
+# Android machine-local configuration, build outputs and signing material
+Apps/SoftDeck-Android/.gradle/
+Apps/SoftDeck-Android/**/build/
+Apps/SoftDeck-Android/.kotlin/
+Apps/SoftDeck-Android/local.properties
+*.jks
+*.keystore
+Release/Android/
+
+# Phase 19 release artifacts and local Authenticode credentials
+Release/v*/
+*.pfx
+Release/.softdeck-*/
+Release/*.lock/

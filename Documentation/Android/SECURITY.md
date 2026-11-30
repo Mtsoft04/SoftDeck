@@ -1,0 +1,3 @@
+# Android security
+
+The manifest disables cleartext and automatic backup. Device transfer and cloud extraction rules exclude app data. A Keystore P-256 identity signs pairing and session proofs and exposes a public fingerprint. The paired Mac certificate pin and public key are stored in an AES-GCM file protected by a separate Keystore key. Discovery starts on demand and advertised names are bounded and untrusted. Local backup uses the Swift-compatible AEAD envelope with a random 256-bit recovery code. Room stores local configuration in the app sandbox. The Mac Agent authorizes audio for explicit sessions and can revoke phones. Production distribution signing, hardware-backed key acceptance and independent Android security testing remain open.

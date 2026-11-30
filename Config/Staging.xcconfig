@@ -1,0 +1,9 @@
+#include "Base.xcconfig"
+SOFTDECK_ENVIRONMENT = staging
+SOFTDECK_LOG_LEVEL = info
+SOFTDECK_DIAGNOSTICS_ENABLED = YES
+SWIFT_COMPILATION_MODE = wholemodule
+SWIFT_OPTIMIZATION_LEVEL = -O
+DEBUG_INFORMATION_FORMAT = dwarf-with-dsym
+#include? "Local.xcconfig"
+#include? "Staging.local.xcconfig"

@@ -1,0 +1,9 @@
+# State management
+
+iOS owns small Observation models on the main actor. The scene tracks active, inactive and background phases. Window-local selection contains active profile, active deck and selected device IDs. A profile change clears any active deck, and a deck selection must belong to the active profile. The dashboard projects authenticated session state into the existing connection label. Settings load through the settings use case, while repositories own the data. A scene-owned task refreshes connection state from the coordinator when it sees a typed connection event.
+
+`AppRoute` supports dashboard, deck, profiles, typed profile details, devices, typed device details and settings. The root passes a path to `NavigationStack` and exposes the typed profile picker modal. `AppNavigation.show` replaces the route path, which provides an entry point for future deep-link handling. Dashboard and the settings summary are live. Feature detail screens and the picker contents are placeholders.
+
+The Agent uses its native menu bar for status and its Settings scene for controls. The platform delegate calls the application lifecycle coordinator, which makes repeated start and stop operations idempotent. The observable model carries local service and connection-service availability, permission availability and a connection summary. The Settings scene observes authenticated session changes through its task. Current availability is local service available, connection service unavailable, and permissions not requested. Future multi-device sessions will need an aggregate session source.
+
+Domain state and repository snapshots remain independent of SwiftUI. The event bus signals invalidation or committed changes. Views and models read authoritative state from the appropriate repository or coordinator.

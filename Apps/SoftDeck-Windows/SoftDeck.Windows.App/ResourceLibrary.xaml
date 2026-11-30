@@ -1,0 +1,48 @@
+<Window x:Class="SoftDeck.Windows.App.ResourceLibrary"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="SoftDeck Resource Library" Width="760" Height="490" MinWidth="560" MinHeight="340"
+        WindowStartupLocation="CenterOwner" AllowDrop="True" Drop="DropResources">
+    <DockPanel Margin="16">
+        <StackPanel DockPanel.Dock="Top">
+            <WrapPanel>
+                <Button x:Name="Files" Click="AddFiles" />
+                <Button x:Name="Folders" Click="AddFolder" />
+            </WrapPanel>
+            <DockPanel Margin="0,8,0,0">
+                <Button x:Name="Website" DockPanel.Dock="Right" Click="AddWebsite" />
+                <TextBox x:Name="Address" AutomationProperties.Name="Website URL" />
+            </DockPanel>
+            <DockPanel Margin="0,8,0,8">
+                <TextBlock x:Name="SearchLabel" DockPanel.Dock="Left" VerticalAlignment="Center" Margin="0,0,8,0" />
+                <ComboBox x:Name="Filter" DockPanel.Dock="Right" MinWidth="125" SelectionChanged="FilterChanged" />
+                <TextBox x:Name="Search" TextChanged="SearchChanged" AutomationProperties.Name="Search resources" />
+            </DockPanel>
+        </StackPanel>
+        <StackPanel DockPanel.Dock="Bottom">
+            <DockPanel Margin="0,8,0,0">
+                <Button x:Name="Rename" DockPanel.Dock="Right" Click="RenameItem" />
+                <TextBox x:Name="NameInput" AutomationProperties.Name="Resource name" />
+            </DockPanel>
+            <WrapPanel Margin="0,8,0,0">
+                <Button x:Name="Open" Click="OpenItem" />
+                <Button x:Name="Reveal" Click="RevealItem" />
+                <Button x:Name="Validate" Click="CheckItem" />
+                <Button x:Name="Relink" Click="RelinkItem" />
+                <Button x:Name="Share" Click="ToggleSharing" />
+                <Button x:Name="Remove" Click="RemoveItem" />
+            </WrapPanel>
+            <TextBlock x:Name="Result" Margin="0,6,0,0" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
+        </StackPanel>
+        <ListBox x:Name="Entries" SelectionChanged="Selected">
+            <ListBox.ItemTemplate>
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal" Margin="4">
+                        <Image Source="{Binding Icon}" Width="22" Height="22" Margin="0,0,8,0" />
+                        <TextBlock Text="{Binding Resource.Name}" VerticalAlignment="Center" />
+                    </StackPanel>
+                </DataTemplate>
+            </ListBox.ItemTemplate>
+        </ListBox>
+    </DockPanel>
+</Window>

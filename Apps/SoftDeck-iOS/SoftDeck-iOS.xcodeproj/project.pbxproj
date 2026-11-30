@@ -1,0 +1,854 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		122000000000000000000001 /* Features/Integrations/IntegrationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000001 /* Features/Integrations/IntegrationController.swift */; };
+		122000000000000000000002 /* Features/Integrations/IntegrationCenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000002 /* Features/Integrations/IntegrationCenter.swift */; };
+		122000000000000000000005 /* Features/Integrations/IntegrationEnvironments.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000005 /* Features/Integrations/IntegrationEnvironments.swift */; };
+		122000000000000000000004 /* Features/Integrations/IntegrationAssistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000004 /* Features/Integrations/IntegrationAssistant.swift */; };
+		122000000000000000000003 /* Features/Integrations/IntegrationEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000003 /* Features/Integrations/IntegrationEditor.swift */; };
+		132000000000000000000001 /* Features/Plugins/PluginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000001 /* Features/Plugins/PluginManager.swift */; };
+		132000000000000000000002 /* Features/Plugins/PluginDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000002 /* Features/Plugins/PluginDetail.swift */; };
+		132000000000000000000003 /* Features/Plugins/PluginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000003 /* Features/Plugins/PluginController.swift */; };
+		132000000000000000000004 /* Features/Plugins/PluginCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000004 /* Features/Plugins/PluginCatalog.swift */; };
+		132000000000000000000005 /* Features/Library/TileDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000005 /* Features/Library/TileDraft.swift */; };
+		132000000000000000000006 /* Features/Macros/MacroStepForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000006 /* Features/Macros/MacroStepForm.swift */; };
+		142000000000000000000008 /* Features/Settings/StudioDownloadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 141000000000000000000008 /* Features/Settings/StudioDownloadView.swift */; };
+		112000000000000000000004 /* Features/Macros/MacroManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111000000000000000000004 /* Features/Macros/MacroManager.swift */; };
+		112000000000000000000003 /* Features/Macros/MacroStepDraft.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111000000000000000000003 /* Features/Macros/MacroStepDraft.swift */; };
+		112000000000000000000002 /* Features/Macros/MacroBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111000000000000000000002 /* Features/Macros/MacroBuilder.swift */; };
+		112000000000000000000001 /* Features/Macros/MacroController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 111000000000000000000001 /* Features/Macros/MacroController.swift */; };
+		102000000000000000000001 /* Features/Library/WorkspaceNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 101000000000000000000001 /* Features/Library/WorkspaceNavigation.swift */; };
+		092000000000000000000007 /* Features/DeckEditor/DeckEditorWorkspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000007 /* Features/DeckEditor/DeckEditorWorkspace.swift */; };
+		092000000000000000000006 /* Tests/Unit/DeckEditorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000006 /* Tests/Unit/DeckEditorTests.swift */; };
+		092000000000000000000005 /* Features/DeckEditor/DeckButtonInspector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000005 /* Features/DeckEditor/DeckButtonInspector.swift */; };
+		092000000000000000000004 /* Features/DeckEditor/DeckEditorCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000004 /* Features/DeckEditor/DeckEditorCanvas.swift */; };
+		092000000000000000000003 /* Features/DeckEditor/DeckEditorScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000003 /* Features/DeckEditor/DeckEditorScreen.swift */; };
+		092000000000000000000002 /* Features/DeckEditor/DeckEditorFiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 091000000000000000000002 /* Features/DeckEditor/DeckEditorFiles.swift */; };
+		010D8641E0B5DAA07BADAB9D /* SoftDeckCore in Frameworks */ = {isa = PBXBuildFile; productRef = C51E79BD9AFC84D48B8D846F /* SoftDeckCore */; };
+		06EA724FE1A3EED9E4FC3A63 /* Features/Library/LibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E45AAF9514642967C340F8AA /* Features/Library/LibraryModel.swift */; };
+		0B57B32B27C87BB646628C2F /* SoftDeckNetworking in Frameworks */ = {isa = PBXBuildFile; productRef = DBA4E2CC3323251AFB46B1A5 /* SoftDeckNetworking */; };
+		0FB57A5B263DC3A74DCE8212 /* Features/Settings/SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFFF0F12039EB5FCA29A539D /* Features/Settings/SettingsView.swift */; };
+		10AAF7B7FE01A871688E6F7C /* Configuration/StarterTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95B9B48FE363C4827448079F /* Configuration/StarterTemplates.swift */; };
+		124CC1395E08D53D5E8E15EA /* Features/Home/HomeModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7098EA7F5A40D9870E498438 /* Features/Home/HomeModel.swift */; };
+		1D1D59BEA492506CF951DC71 /* Configuration/AppBootstrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4CDABCD003219F5411D7999 /* Configuration/AppBootstrapper.swift */; };
+		2B6DD834FC72B1CE7446C3B3 /* Features/Library/ProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A554B17B60782BF7686A3A8 /* Features/Library/ProfilesView.swift */; };
+		2F5BBD7B105B0EA5B3C681BD /* Features/Devices/DevicesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B56ECAA73D7F7CC4416484A4 /* Features/Devices/DevicesView.swift */; };
+		2FFFCC5749FE0D807C732006 /* Features/Navigation/AppNavigation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 345765B95B7091CBF4D0F2FF /* Features/Navigation/AppNavigation.swift */; };
+		38AB90835CC37E2C9B2AB757 /* SoftDeckStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 00152D50909D1BD6E9C268B9 /* SoftDeckStorage */; };
+		152000000000000000000001 /* SoftDeckCloud in Frameworks */ = {isa = PBXBuildFile; productRef = 152000000000000000000002 /* SoftDeckCloud */; };
+		39688C092C48C38486317154 /* Features/Library/LibraryEditors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A8E46DBE6DD022BBC517CCF /* Features/Library/LibraryEditors.swift */; };
+		39ED6F34CAA72A3E2D1F1973 /* App/SoftDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCF963C2AF5B0C3CDCB5476D /* App/SoftDeckApp.swift */; };
+		3EEACCDC858027EEA982E762 /* SoftDeckActions in Frameworks */ = {isa = PBXBuildFile; productRef = 98A4065B08C403E461F22AB0 /* SoftDeckActions */; };
+		40094E1B961AE92172F6AF41 /* Configuration/Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE1925AE7DB94E65887131C2 /* Configuration/Localization.swift */; };
+		5DE81011BEC806BBBF519280 /* Configuration/AppDependencies.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54A3DBAABBEDBF29E37E212A /* Configuration/AppDependencies.swift */; };
+		5FE165DCCFE30388D8847C9D /* Features/Onboarding/OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47B2FA02C60811D8FCAF64A9 /* Features/Onboarding/OnboardingView.swift */; };
+		67ED8FB3CF6757D1A2E69323 /* SoftDeckModels in Frameworks */ = {isa = PBXBuildFile; productRef = 3646029F9E9BD3A02A8E2044 /* SoftDeckModels */; };
+		69B9BC4B1728AFB2B776FDC4 /* Features/Navigation/IdleTimer.swift in Sources */ = {isa = PBXBuildFile; fileRef = B55E80CBBF942AC197F67EAF /* Features/Navigation/IdleTimer.swift */; };
+		70EB979897106A6F3A648B6D /* Resources/StarterProfiles.json in Resources */ = {isa = PBXBuildFile; fileRef = 55EB700439F5F49F9EA630AC /* Resources/StarterProfiles.json */; };
+		78CC50F2A0A7B5387E939A92 /* Resources/InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = F2882F995262A5F4B68894C7 /* Resources/InfoPlist.xcstrings */; };
+		7B93E6A8FAF0B472741A4C25 /* SoftDeckDesignSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 1F0D5A27ED6215620E0D8F14 /* SoftDeckDesignSystem */; };
+		7EE0C1778715E1469B77EFB9 /* Configuration/PresentationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC75D816AEEC18D611496EF4 /* Configuration/PresentationState.swift */; };
+		7FA1CC315A396C32DBAED584 /* Features/Navigation/AppRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3FBA088BFD00B4A2E7B424E /* Features/Navigation/AppRootView.swift */; };
+		86EFF7CBC712D3551A7EBBDB /* Features/Devices/MobileControlView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 797179EDB91B284433212CE3 /* Features/Devices/MobileControlView.swift */; };
+		91CFF5642C5467C47E4F0D26 /* Resources/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 61D369F0726D002CED70403A /* Resources/PrivacyInfo.xcprivacy */; };
+		B77846952B5744A41B1C3B6F /* Features/Devices/MobilePairingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E6EFAA818200723781D59E /* Features/Devices/MobilePairingView.swift */; };
+		BCFC61F96AA67F67BF87514E /* Features/Home/HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9356A726129768B08C9EEE7D /* Features/Home/HomeView.swift */; };
+		132000000000000000000007 /* Tests/UI/PluginUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 131000000000000000000007 /* Tests/UI/PluginUITests.swift */; };
+		122000000000000000000006 /* Tests/UI/IntegrationUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121000000000000000000006 /* Tests/UI/IntegrationUITests.swift */; };
+		C95B30BF51298DD3A9BF1EEA /* Tests/UI/SoftDeckUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8F70AD7A140992551D91C24 /* Tests/UI/SoftDeckUITests.swift */; };
+		D9663F88D9082BB4EE9A67F8 /* SoftDeckSecurity in Frameworks */ = {isa = PBXBuildFile; productRef = 4A429920B2A2689C5323D5F0 /* SoftDeckSecurity */; };
+		DA2982459B44E5730D96D879 /* Tests/Unit/HomeModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B07E38D18FF5221C44189DEF /* Tests/Unit/HomeModelTests.swift */; };
+		EB44CB989AFF9A227FF71BE0 /* Resources/Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6B1F7950EF76E82CD58DA9AD /* Resources/Localizable.xcstrings */; };
+		FCCEFA60A4C6EA524A457364 /* Resources/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 76A132EC405DD6D97BDBFF0A /* Resources/Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		682A2ECA62AAA04928BA9581 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D5E7DFC4C811D78DFB559DDB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69E8C008DA38A6F352B7FA30;
+			remoteInfo = SoftDeck;
+		};
+		A543A13479D19E26DCD199BD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D5E7DFC4C811D78DFB559DDB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 69E8C008DA38A6F352B7FA30;
+			remoteInfo = SoftDeck;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		121000000000000000000001 /* Features/Integrations/IntegrationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Integrations/IntegrationController.swift; sourceTree = "<group>"; };
+		121000000000000000000002 /* Features/Integrations/IntegrationCenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Integrations/IntegrationCenter.swift; sourceTree = "<group>"; };
+		121000000000000000000005 /* Features/Integrations/IntegrationEnvironments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Integrations/IntegrationEnvironments.swift; sourceTree = "<group>"; };
+		121000000000000000000004 /* Features/Integrations/IntegrationAssistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Integrations/IntegrationAssistant.swift; sourceTree = "<group>"; };
+		121000000000000000000003 /* Features/Integrations/IntegrationEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Integrations/IntegrationEditor.swift; sourceTree = "<group>"; };
+		131000000000000000000001 /* Features/Plugins/PluginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Plugins/PluginManager.swift; sourceTree = "<group>"; };
+		131000000000000000000002 /* Features/Plugins/PluginDetail.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Plugins/PluginDetail.swift; sourceTree = "<group>"; };
+		131000000000000000000003 /* Features/Plugins/PluginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Plugins/PluginController.swift; sourceTree = "<group>"; };
+		131000000000000000000004 /* Features/Plugins/PluginCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Plugins/PluginCatalog.swift; sourceTree = "<group>"; };
+		131000000000000000000005 /* Features/Library/TileDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Library/TileDraft.swift; sourceTree = "<group>"; };
+		131000000000000000000006 /* Features/Macros/MacroStepForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Macros/MacroStepForm.swift; sourceTree = "<group>"; };
+		141000000000000000000008 /* Features/Settings/StudioDownloadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/StudioDownloadView.swift; sourceTree = "<group>"; };
+		111000000000000000000004 /* Features/Macros/MacroManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Macros/MacroManager.swift; sourceTree = "<group>"; };
+		111000000000000000000003 /* Features/Macros/MacroStepDraft.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Macros/MacroStepDraft.swift; sourceTree = "<group>"; };
+		111000000000000000000002 /* Features/Macros/MacroBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Macros/MacroBuilder.swift; sourceTree = "<group>"; };
+		111000000000000000000001 /* Features/Macros/MacroController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Macros/MacroController.swift; sourceTree = "<group>"; };
+		101000000000000000000001 /* Features/Library/WorkspaceNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Library/WorkspaceNavigation.swift; sourceTree = "<group>"; };
+		091000000000000000000007 /* Features/DeckEditor/DeckEditorWorkspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/DeckEditor/DeckEditorWorkspace.swift; sourceTree = "<group>"; };
+		091000000000000000000006 /* Tests/Unit/DeckEditorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/Unit/DeckEditorTests.swift; sourceTree = "<group>"; };
+		091000000000000000000005 /* Features/DeckEditor/DeckButtonInspector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/DeckEditor/DeckButtonInspector.swift; sourceTree = "<group>"; };
+		091000000000000000000004 /* Features/DeckEditor/DeckEditorCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/DeckEditor/DeckEditorCanvas.swift; sourceTree = "<group>"; };
+		091000000000000000000003 /* Features/DeckEditor/DeckEditorScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/DeckEditor/DeckEditorScreen.swift; sourceTree = "<group>"; };
+		091000000000000000000002 /* Features/DeckEditor/DeckEditorFiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/DeckEditor/DeckEditorFiles.swift; sourceTree = "<group>"; };
+		0A554B17B60782BF7686A3A8 /* Features/Library/ProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Library/ProfilesView.swift; sourceTree = "<group>"; };
+		131AFB18C2ACD0490B795D11 /* Resources/Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Resources/Info.plist; sourceTree = "<group>"; };
+		345765B95B7091CBF4D0F2FF /* Features/Navigation/AppNavigation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Navigation/AppNavigation.swift; sourceTree = "<group>"; };
+		3A8E46DBE6DD022BBC517CCF /* Features/Library/LibraryEditors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Library/LibraryEditors.swift; sourceTree = "<group>"; };
+		4273C3BFA66104A7F62816A9 /* ../../Config/Staging.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ../../Config/Staging.xcconfig; sourceTree = "<group>"; };
+		47B2FA02C60811D8FCAF64A9 /* Features/Onboarding/OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Onboarding/OnboardingView.swift; sourceTree = "<group>"; };
+		54A3DBAABBEDBF29E37E212A /* Configuration/AppDependencies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration/AppDependencies.swift; sourceTree = "<group>"; };
+		54E6EFAA818200723781D59E /* Features/Devices/MobilePairingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Devices/MobilePairingView.swift; sourceTree = "<group>"; };
+		55EB700439F5F49F9EA630AC /* Resources/StarterProfiles.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Resources/StarterProfiles.json; sourceTree = "<group>"; };
+		61D369F0726D002CED70403A /* Resources/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = Resources/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		6B1F7950EF76E82CD58DA9AD /* Resources/Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Resources/Localizable.xcstrings; sourceTree = "<group>"; };
+		7098EA7F5A40D9870E498438 /* Features/Home/HomeModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/HomeModel.swift; sourceTree = "<group>"; };
+		76A132EC405DD6D97BDBFF0A /* Resources/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Resources/Assets.xcassets; sourceTree = "<group>"; };
+		797179EDB91B284433212CE3 /* Features/Devices/MobileControlView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Devices/MobileControlView.swift; sourceTree = "<group>"; };
+		8B0F4268FD41CEE781330B98 /* ../../Config/Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ../../Config/Release.xcconfig; sourceTree = "<group>"; };
+		9356A726129768B08C9EEE7D /* Features/Home/HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Home/HomeView.swift; sourceTree = "<group>"; };
+		95B9B48FE363C4827448079F /* Configuration/StarterTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration/StarterTemplates.swift; sourceTree = "<group>"; };
+		131000000000000000000007 /* Tests/UI/PluginUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UI/PluginUITests.swift; sourceTree = "<group>"; };
+		121000000000000000000006 /* Tests/UI/IntegrationUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UI/IntegrationUITests.swift; sourceTree = "<group>"; };
+		A8F70AD7A140992551D91C24 /* Tests/UI/SoftDeckUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UI/SoftDeckUITests.swift; sourceTree = "<group>"; };
+		B07E38D18FF5221C44189DEF /* Tests/Unit/HomeModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/Unit/HomeModelTests.swift; sourceTree = "<group>"; };
+		B4835CB5B7CB1975C4395F83 /* ../../Config/Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ../../Config/Base.xcconfig; sourceTree = "<group>"; };
+		B55E80CBBF942AC197F67EAF /* Features/Navigation/IdleTimer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Navigation/IdleTimer.swift; sourceTree = "<group>"; };
+		B56ECAA73D7F7CC4416484A4 /* Features/Devices/DevicesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Devices/DevicesView.swift; sourceTree = "<group>"; };
+		BCF963C2AF5B0C3CDCB5476D /* App/SoftDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App/SoftDeckApp.swift; sourceTree = "<group>"; };
+		BDF976F2C1663071C0EA645B /* SoftDeckUnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoftDeckUnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BE1925AE7DB94E65887131C2 /* Configuration/Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration/Localization.swift; sourceTree = "<group>"; };
+		D356F5D3C4E01F18CFDBF82A /* SoftDeckUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SoftDeckUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DA4149D222479050C8516E03 /* ../../Config/Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ../../Config/Debug.xcconfig; sourceTree = "<group>"; };
+		DC75D816AEEC18D611496EF4 /* Configuration/PresentationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration/PresentationState.swift; sourceTree = "<group>"; };
+		E45AAF9514642967C340F8AA /* Features/Library/LibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Library/LibraryModel.swift; sourceTree = "<group>"; };
+		E4CDABCD003219F5411D7999 /* Configuration/AppBootstrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration/AppBootstrapper.swift; sourceTree = "<group>"; };
+		EA89E8A303D325A85BB01FA3 /* SoftDeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SoftDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F2882F995262A5F4B68894C7 /* Resources/InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Resources/InfoPlist.xcstrings; sourceTree = "<group>"; };
+		F3FBA088BFD00B4A2E7B424E /* Features/Navigation/AppRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Navigation/AppRootView.swift; sourceTree = "<group>"; };
+		FFFF0F12039EB5FCA29A539D /* Features/Settings/SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Features/Settings/SettingsView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		016DE7F10B72F8E5CB9EBAFD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24505E52C0F00A580DE5CEAF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				010D8641E0B5DAA07BADAB9D /* SoftDeckCore in Frameworks */,
+				D9663F88D9082BB4EE9A67F8 /* SoftDeckSecurity in Frameworks */,
+				3EEACCDC858027EEA982E762 /* SoftDeckActions in Frameworks */,
+				38AB90835CC37E2C9B2AB757 /* SoftDeckStorage in Frameworks */,
+				152000000000000000000001 /* SoftDeckCloud in Frameworks */,
+				67ED8FB3CF6757D1A2E69323 /* SoftDeckModels in Frameworks */,
+				7B93E6A8FAF0B472741A4C25 /* SoftDeckDesignSystem in Frameworks */,
+				0B57B32B27C87BB646628C2F /* SoftDeckNetworking in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8930199830B2EED3FC25B3B6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		005F3A4B2F89C317A5F40C74 = {
+			isa = PBXGroup;
+			children = (
+				F2882F995262A5F4B68894C7 /* Resources/InfoPlist.xcstrings */,
+				54E6EFAA818200723781D59E /* Features/Devices/MobilePairingView.swift */,
+				797179EDB91B284433212CE3 /* Features/Devices/MobileControlView.swift */,
+				D1A68E5615E40BE29EA3109F /* App */,
+				0A7DBD030F9FDD376164E005 /* Configuration */,
+				AE1A1D91152B92E9DDA006DD /* Features */,
+				C389D44B1E064A04CB770F6E /* Resources */,
+				8D2C5F9EA6D4444A3F1E9D02 /* Tests */,
+				3065349B5CC422EF1C882B3F /* Config */,
+				7F270A05AB5AAB2143B35435 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		0A7DBD030F9FDD376164E005 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				54A3DBAABBEDBF29E37E212A /* Configuration/AppDependencies.swift */,
+				95B9B48FE363C4827448079F /* Configuration/StarterTemplates.swift */,
+				BE1925AE7DB94E65887131C2 /* Configuration/Localization.swift */,
+				E4CDABCD003219F5411D7999 /* Configuration/AppBootstrapper.swift */,
+				DC75D816AEEC18D611496EF4 /* Configuration/PresentationState.swift */,
+			);
+			name = Configuration;
+			sourceTree = "<group>";
+		};
+		3065349B5CC422EF1C882B3F /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				DA4149D222479050C8516E03 /* ../../Config/Debug.xcconfig */,
+				4273C3BFA66104A7F62816A9 /* ../../Config/Staging.xcconfig */,
+				8B0F4268FD41CEE781330B98 /* ../../Config/Release.xcconfig */,
+				B4835CB5B7CB1975C4395F83 /* ../../Config/Base.xcconfig */,
+			);
+			name = Config;
+			sourceTree = "<group>";
+		};
+		4D253CDE331E2D00B3EA3011 /* Unit */ = {
+			isa = PBXGroup;
+			children = (
+				091000000000000000000006 /* Tests/Unit/DeckEditorTests.swift */,
+				B07E38D18FF5221C44189DEF /* Tests/Unit/HomeModelTests.swift */,
+			);
+			name = Unit;
+			sourceTree = "<group>";
+		};
+		7F270A05AB5AAB2143B35435 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EA89E8A303D325A85BB01FA3 /* SoftDeck.app */,
+				BDF976F2C1663071C0EA645B /* SoftDeckUnitTests.xctest */,
+				D356F5D3C4E01F18CFDBF82A /* SoftDeckUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8D2C5F9EA6D4444A3F1E9D02 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				B8749F2A6189A4AD38AFAC3B /* UI */,
+				4D253CDE331E2D00B3EA3011 /* Unit */,
+			);
+			name = Tests;
+			sourceTree = "<group>";
+		};
+		AE1A1D91152B92E9DDA006DD /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				F21138B4EEEA1D972D3A816F /* Home */,
+				F6867EEE0AE087406123B5CF /* Application Shell */,
+				F7025B12D9081174C296B721 /* Navigation */,
+			);
+			name = Features;
+			sourceTree = "<group>";
+		};
+		B8749F2A6189A4AD38AFAC3B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				131000000000000000000007 /* Tests/UI/PluginUITests.swift */,
+				121000000000000000000006 /* Tests/UI/IntegrationUITests.swift */,
+				A8F70AD7A140992551D91C24 /* Tests/UI/SoftDeckUITests.swift */,
+			);
+			name = UI;
+			sourceTree = "<group>";
+		};
+		C389D44B1E064A04CB770F6E /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				76A132EC405DD6D97BDBFF0A /* Resources/Assets.xcassets */,
+				55EB700439F5F49F9EA630AC /* Resources/StarterProfiles.json */,
+				61D369F0726D002CED70403A /* Resources/PrivacyInfo.xcprivacy */,
+				6B1F7950EF76E82CD58DA9AD /* Resources/Localizable.xcstrings */,
+				131AFB18C2ACD0490B795D11 /* Resources/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		D1A68E5615E40BE29EA3109F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BCF963C2AF5B0C3CDCB5476D /* App/SoftDeckApp.swift */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		F21138B4EEEA1D972D3A816F /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				7098EA7F5A40D9870E498438 /* Features/Home/HomeModel.swift */,
+				9356A726129768B08C9EEE7D /* Features/Home/HomeView.swift */,
+			);
+			name = Home;
+			sourceTree = "<group>";
+		};
+		F6867EEE0AE087406123B5CF /* Application Shell */ = {
+			isa = PBXGroup;
+			children = (
+				B56ECAA73D7F7CC4416484A4 /* Features/Devices/DevicesView.swift */,
+				091000000000000000000002 /* Features/DeckEditor/DeckEditorFiles.swift */,
+				091000000000000000000003 /* Features/DeckEditor/DeckEditorScreen.swift */,
+				091000000000000000000004 /* Features/DeckEditor/DeckEditorCanvas.swift */,
+				091000000000000000000005 /* Features/DeckEditor/DeckButtonInspector.swift */,
+				091000000000000000000007 /* Features/DeckEditor/DeckEditorWorkspace.swift */,
+				101000000000000000000001 /* Features/Library/WorkspaceNavigation.swift */,
+				3A8E46DBE6DD022BBC517CCF /* Features/Library/LibraryEditors.swift */,
+				111000000000000000000001 /* Features/Macros/MacroController.swift */,
+				111000000000000000000002 /* Features/Macros/MacroBuilder.swift */,
+				111000000000000000000003 /* Features/Macros/MacroStepDraft.swift */,
+				121000000000000000000001 /* Features/Integrations/IntegrationController.swift */,
+				121000000000000000000002 /* Features/Integrations/IntegrationCenter.swift */,
+				121000000000000000000005 /* Features/Integrations/IntegrationEnvironments.swift */,
+				121000000000000000000004 /* Features/Integrations/IntegrationAssistant.swift */,
+				121000000000000000000003 /* Features/Integrations/IntegrationEditor.swift */,
+				131000000000000000000001 /* Features/Plugins/PluginManager.swift */,
+				131000000000000000000002 /* Features/Plugins/PluginDetail.swift */,
+				131000000000000000000003 /* Features/Plugins/PluginController.swift */,
+				131000000000000000000004 /* Features/Plugins/PluginCatalog.swift */,
+				131000000000000000000005 /* Features/Library/TileDraft.swift */,
+				131000000000000000000006 /* Features/Macros/MacroStepForm.swift */,
+				141000000000000000000008 /* Features/Settings/StudioDownloadView.swift */,
+				111000000000000000000004 /* Features/Macros/MacroManager.swift */,
+				E45AAF9514642967C340F8AA /* Features/Library/LibraryModel.swift */,
+				0A554B17B60782BF7686A3A8 /* Features/Library/ProfilesView.swift */,
+				B55E80CBBF942AC197F67EAF /* Features/Navigation/IdleTimer.swift */,
+				47B2FA02C60811D8FCAF64A9 /* Features/Onboarding/OnboardingView.swift */,
+				FFFF0F12039EB5FCA29A539D /* Features/Settings/SettingsView.swift */,
+			);
+			name = "Application Shell";
+			sourceTree = "<group>";
+		};
+		F7025B12D9081174C296B721 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				345765B95B7091CBF4D0F2FF /* Features/Navigation/AppNavigation.swift */,
+				F3FBA088BFD00B4A2E7B424E /* Features/Navigation/AppRootView.swift */,
+			);
+			name = Navigation;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		69E8C008DA38A6F352B7FA30 /* SoftDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3AB293374FFDD1DA4A8E67B6 /* Build configuration list for PBXNativeTarget "SoftDeck" */;
+			buildPhases = (
+				5E9670CAA1EA8B38DD59AA53 /* Sources */,
+				24505E52C0F00A580DE5CEAF /* Frameworks */,
+				9DBF557C5D445FBB188E0F7B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SoftDeck;
+			packageProductDependencies = (
+				4A429920B2A2689C5323D5F0 /* SoftDeckSecurity */,
+				98A4065B08C403E461F22AB0 /* SoftDeckActions */,
+				00152D50909D1BD6E9C268B9 /* SoftDeckStorage */,
+				152000000000000000000002 /* SoftDeckCloud */,
+				C51E79BD9AFC84D48B8D846F /* SoftDeckCore */,
+				3646029F9E9BD3A02A8E2044 /* SoftDeckModels */,
+				1F0D5A27ED6215620E0D8F14 /* SoftDeckDesignSystem */,
+				DBA4E2CC3323251AFB46B1A5 /* SoftDeckNetworking */,
+			);
+			productName = SoftDeck;
+			productReference = EA89E8A303D325A85BB01FA3 /* SoftDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9321C8470289922C26A59F7B /* SoftDeckUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 04DBBACE8AFD05AF904C9937 /* Build configuration list for PBXNativeTarget "SoftDeckUITests" */;
+			buildPhases = (
+				A386164121EBC40C0EDE4955 /* Sources */,
+				8930199830B2EED3FC25B3B6 /* Frameworks */,
+				B93EB857E54B1C38CEBDE538 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B93F01B0A7A3353F3D5D791C /* PBXTargetDependency */,
+			);
+			name = SoftDeckUITests;
+			productName = SoftDeckUITests;
+			productReference = D356F5D3C4E01F18CFDBF82A /* SoftDeckUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		FF479F1E9F8C1CB391D7FE09 /* SoftDeckUnitTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C0F1A609A3A1E8251CE969ED /* Build configuration list for PBXNativeTarget "SoftDeckUnitTests" */;
+			buildPhases = (
+				9127C7E04065DF4BDC85C4A5 /* Sources */,
+				016DE7F10B72F8E5CB9EBAFD /* Frameworks */,
+				37E548D71AFA96832BEE85A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2319F298E3A8FE35FC73F7A6 /* PBXTargetDependency */,
+			);
+			name = SoftDeckUnitTests;
+			productName = SoftDeckUnitTests;
+			productReference = BDF976F2C1663071C0EA645B /* SoftDeckUnitTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D5E7DFC4C811D78DFB559DDB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					69E8C008DA38A6F352B7FA30 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					9321C8470289922C26A59F7B = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 69E8C008DA38A6F352B7FA30;
+					};
+					FF479F1E9F8C1CB391D7FE09 = {
+						CreatedOnToolsVersion = 16.4;
+						TestTargetID = 69E8C008DA38A6F352B7FA30;
+					};
+				};
+			};
+			buildConfigurationList = 46F655B76DDC6A7BDCF00C58 /* Build configuration list for PBXProject "SoftDeck-iOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				vi,
+				en,
+				Base,
+			);
+			mainGroup = 005F3A4B2F89C317A5F40C74;
+			packageReferences = (
+				1322F9E6FEEB1BE9957E024B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckSecurity" */,
+				64255B894D0071FF5198181B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckActions" */,
+				B98861ACC240EDF9DB1DEACC /* XCLocalSwiftPackageReference "../../Packages/SoftDeckStorage" */,
+				152000000000000000000003 /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCloud" */,
+				F44BB7DC65F5F90E466A167C /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCore" */,
+				FF57A0C03C1564D2E26B55AA /* XCLocalSwiftPackageReference "../../Packages/SoftDeckModels" */,
+				9C706225EBDA4529707F3AFB /* XCLocalSwiftPackageReference "../../Packages/SoftDeckDesignSystem" */,
+				11771020DA7261463423EA8B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckNetworking" */,
+			);
+			productRefGroup = 7F270A05AB5AAB2143B35435 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				69E8C008DA38A6F352B7FA30 /* SoftDeck */,
+				FF479F1E9F8C1CB391D7FE09 /* SoftDeckUnitTests */,
+				9321C8470289922C26A59F7B /* SoftDeckUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		37E548D71AFA96832BEE85A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9DBF557C5D445FBB188E0F7B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FCCEFA60A4C6EA524A457364 /* Resources/Assets.xcassets in Resources */,
+				70EB979897106A6F3A648B6D /* Resources/StarterProfiles.json in Resources */,
+				91CFF5642C5467C47E4F0D26 /* Resources/PrivacyInfo.xcprivacy in Resources */,
+				EB44CB989AFF9A227FF71BE0 /* Resources/Localizable.xcstrings in Resources */,
+				78CC50F2A0A7B5387E939A92 /* Resources/InfoPlist.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B93EB857E54B1C38CEBDE538 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5E9670CAA1EA8B38DD59AA53 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B77846952B5744A41B1C3B6F /* Features/Devices/MobilePairingView.swift in Sources */,
+				86EFF7CBC712D3551A7EBBDB /* Features/Devices/MobileControlView.swift in Sources */,
+				39ED6F34CAA72A3E2D1F1973 /* App/SoftDeckApp.swift in Sources */,
+				5DE81011BEC806BBBF519280 /* Configuration/AppDependencies.swift in Sources */,
+				124CC1395E08D53D5E8E15EA /* Features/Home/HomeModel.swift in Sources */,
+				7FA1CC315A396C32DBAED584 /* Features/Navigation/AppRootView.swift in Sources */,
+				0FB57A5B263DC3A74DCE8212 /* Features/Settings/SettingsView.swift in Sources */,
+				5FE165DCCFE30388D8847C9D /* Features/Onboarding/OnboardingView.swift in Sources */,
+				69B9BC4B1728AFB2B776FDC4 /* Features/Navigation/IdleTimer.swift in Sources */,
+				2B6DD834FC72B1CE7446C3B3 /* Features/Library/ProfilesView.swift in Sources */,
+				112000000000000000000001 /* Features/Macros/MacroController.swift in Sources */,
+				112000000000000000000002 /* Features/Macros/MacroBuilder.swift in Sources */,
+				112000000000000000000003 /* Features/Macros/MacroStepDraft.swift in Sources */,
+				122000000000000000000001 /* Features/Integrations/IntegrationController.swift in Sources */,
+				122000000000000000000002 /* Features/Integrations/IntegrationCenter.swift in Sources */,
+				122000000000000000000005 /* Features/Integrations/IntegrationEnvironments.swift in Sources */,
+				122000000000000000000004 /* Features/Integrations/IntegrationAssistant.swift in Sources */,
+				122000000000000000000003 /* Features/Integrations/IntegrationEditor.swift in Sources */,
+				132000000000000000000001 /* Features/Plugins/PluginManager.swift in Sources */,
+				132000000000000000000002 /* Features/Plugins/PluginDetail.swift in Sources */,
+				132000000000000000000003 /* Features/Plugins/PluginController.swift in Sources */,
+				132000000000000000000004 /* Features/Plugins/PluginCatalog.swift in Sources */,
+				132000000000000000000005 /* Features/Library/TileDraft.swift in Sources */,
+				132000000000000000000006 /* Features/Macros/MacroStepForm.swift in Sources */,
+				142000000000000000000008 /* Features/Settings/StudioDownloadView.swift in Sources */,
+				112000000000000000000004 /* Features/Macros/MacroManager.swift in Sources */,
+				06EA724FE1A3EED9E4FC3A63 /* Features/Library/LibraryModel.swift in Sources */,
+				092000000000000000000002 /* Features/DeckEditor/DeckEditorFiles.swift in Sources */,
+				092000000000000000000003 /* Features/DeckEditor/DeckEditorScreen.swift in Sources */,
+				092000000000000000000004 /* Features/DeckEditor/DeckEditorCanvas.swift in Sources */,
+				092000000000000000000005 /* Features/DeckEditor/DeckButtonInspector.swift in Sources */,
+				092000000000000000000007 /* Features/DeckEditor/DeckEditorWorkspace.swift in Sources */,
+				102000000000000000000001 /* Features/Library/WorkspaceNavigation.swift in Sources */,
+				39688C092C48C38486317154 /* Features/Library/LibraryEditors.swift in Sources */,
+				2F5BBD7B105B0EA5B3C681BD /* Features/Devices/DevicesView.swift in Sources */,
+				10AAF7B7FE01A871688E6F7C /* Configuration/StarterTemplates.swift in Sources */,
+				40094E1B961AE92172F6AF41 /* Configuration/Localization.swift in Sources */,
+				1D1D59BEA492506CF951DC71 /* Configuration/AppBootstrapper.swift in Sources */,
+				2FFFCC5749FE0D807C732006 /* Features/Navigation/AppNavigation.swift in Sources */,
+				7EE0C1778715E1469B77EFB9 /* Configuration/PresentationState.swift in Sources */,
+				BCFC61F96AA67F67BF87514E /* Features/Home/HomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9127C7E04065DF4BDC85C4A5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				092000000000000000000006 /* Tests/Unit/DeckEditorTests.swift in Sources */,
+				DA2982459B44E5730D96D879 /* Tests/Unit/HomeModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A386164121EBC40C0EDE4955 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				132000000000000000000007 /* Tests/UI/PluginUITests.swift in Sources */,
+				122000000000000000000006 /* Tests/UI/IntegrationUITests.swift in Sources */,
+				C95B30BF51298DD3A9BF1EEA /* Tests/UI/SoftDeckUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2319F298E3A8FE35FC73F7A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69E8C008DA38A6F352B7FA30 /* SoftDeck */;
+			targetProxy = A543A13479D19E26DCD199BD /* PBXContainerItemProxy */;
+		};
+		B93F01B0A7A3353F3D5D791C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 69E8C008DA38A6F352B7FA30 /* SoftDeck */;
+			targetProxy = 682A2ECA62AAA04928BA9581 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0C3C7B85319605E2541B14FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUITests";
+				PRODUCT_NAME = SoftDeckUITests;
+				TEST_TARGET_NAME = SoftDeck;
+			};
+			name = Debug;
+		};
+		16923D56792A2043FC175A86 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4273C3BFA66104A7F62816A9 /* ../../Config/Staging.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		23AE6AC0D5057A0DF46F778F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8B0F4268FD41CEE781330B98 /* ../../Config/Release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2F39995A93F70EBDF4C04363 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUITests";
+				PRODUCT_NAME = SoftDeckUITests;
+				TEST_TARGET_NAME = SoftDeck;
+			};
+			name = Release;
+		};
+		3618B09E7B3CDE4CFB8B896B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUnitTests";
+				PRODUCT_NAME = SoftDeckUnitTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck.app/SoftDeck";
+			};
+			name = Release;
+		};
+		390C2797F31B97FBCDCFA3BA /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 2Y9ANXCP45;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER)";
+				PRODUCT_MODULE_NAME = SoftDeck;
+				PRODUCT_NAME = SoftDeck;
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_IOS_DISPLAY_NAME)";
+			};
+			name = Staging;
+		};
+		40945D3AECFE1DF191A5DBCE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DA4149D222479050C8516E03 /* ../../Config/Debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		48B0329C4BE510D8EF503C56 /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUnitTests";
+				PRODUCT_NAME = SoftDeckUnitTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck.app/SoftDeck";
+			};
+			name = Staging;
+		};
+		946381692F173E29BEE54F30 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 2Y9ANXCP45;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER)";
+				PRODUCT_MODULE_NAME = SoftDeck;
+				PRODUCT_NAME = SoftDeck;
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_IOS_DISPLAY_NAME)";
+			};
+			name = Debug;
+		};
+		9ACB3E89767FF20B2668705E /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUITests";
+				PRODUCT_NAME = SoftDeckUITests;
+				TEST_TARGET_NAME = SoftDeck;
+			};
+			name = Staging;
+		};
+		CA450DE1A374EC32447686BD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER).SoftDeckUnitTests";
+				PRODUCT_NAME = SoftDeckUnitTests;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SoftDeck.app/SoftDeck";
+			};
+			name = Debug;
+		};
+		E18815408ED4C11FCF4DA7B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = 2Y9ANXCP45;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(SOFTDECK_IOS_BUNDLE_IDENTIFIER)";
+				PRODUCT_MODULE_NAME = SoftDeck;
+				PRODUCT_NAME = SoftDeck;
+				SOFTDECK_DISPLAY_NAME = "$(SOFTDECK_IOS_DISPLAY_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04DBBACE8AFD05AF904C9937 /* Build configuration list for PBXNativeTarget "SoftDeckUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0C3C7B85319605E2541B14FC /* Debug */,
+				9ACB3E89767FF20B2668705E /* Staging */,
+				2F39995A93F70EBDF4C04363 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3AB293374FFDD1DA4A8E67B6 /* Build configuration list for PBXNativeTarget "SoftDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				946381692F173E29BEE54F30 /* Debug */,
+				390C2797F31B97FBCDCFA3BA /* Staging */,
+				E18815408ED4C11FCF4DA7B7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		46F655B76DDC6A7BDCF00C58 /* Build configuration list for PBXProject "SoftDeck-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				40945D3AECFE1DF191A5DBCE /* Debug */,
+				16923D56792A2043FC175A86 /* Staging */,
+				23AE6AC0D5057A0DF46F778F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C0F1A609A3A1E8251CE969ED /* Build configuration list for PBXNativeTarget "SoftDeckUnitTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CA450DE1A374EC32447686BD /* Debug */,
+				48B0329C4BE510D8EF503C56 /* Staging */,
+				3618B09E7B3CDE4CFB8B896B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		11771020DA7261463423EA8B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckNetworking" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckNetworking;
+		};
+		1322F9E6FEEB1BE9957E024B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckSecurity" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckSecurity;
+		};
+		64255B894D0071FF5198181B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckActions" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckActions;
+		};
+		9C706225EBDA4529707F3AFB /* XCLocalSwiftPackageReference "../../Packages/SoftDeckDesignSystem" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckDesignSystem;
+		};
+		B98861ACC240EDF9DB1DEACC /* XCLocalSwiftPackageReference "../../Packages/SoftDeckStorage" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckStorage;
+		};
+		152000000000000000000003 /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCloud" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckCloud;
+		};
+		F44BB7DC65F5F90E466A167C /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckCore;
+		};
+		FF57A0C03C1564D2E26B55AA /* XCLocalSwiftPackageReference "../../Packages/SoftDeckModels" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoftDeckModels;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00152D50909D1BD6E9C268B9 /* SoftDeckStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B98861ACC240EDF9DB1DEACC /* XCLocalSwiftPackageReference "../../Packages/SoftDeckStorage" */;
+			productName = SoftDeckStorage;
+		};
+		152000000000000000000002 /* SoftDeckCloud */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 152000000000000000000003 /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCloud" */;
+			productName = SoftDeckCloud;
+		};
+		1F0D5A27ED6215620E0D8F14 /* SoftDeckDesignSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9C706225EBDA4529707F3AFB /* XCLocalSwiftPackageReference "../../Packages/SoftDeckDesignSystem" */;
+			productName = SoftDeckDesignSystem;
+		};
+		3646029F9E9BD3A02A8E2044 /* SoftDeckModels */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = FF57A0C03C1564D2E26B55AA /* XCLocalSwiftPackageReference "../../Packages/SoftDeckModels" */;
+			productName = SoftDeckModels;
+		};
+		4A429920B2A2689C5323D5F0 /* SoftDeckSecurity */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 1322F9E6FEEB1BE9957E024B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckSecurity" */;
+			productName = SoftDeckSecurity;
+		};
+		98A4065B08C403E461F22AB0 /* SoftDeckActions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 64255B894D0071FF5198181B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckActions" */;
+			productName = SoftDeckActions;
+		};
+		C51E79BD9AFC84D48B8D846F /* SoftDeckCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F44BB7DC65F5F90E466A167C /* XCLocalSwiftPackageReference "../../Packages/SoftDeckCore" */;
+			productName = SoftDeckCore;
+		};
+		DBA4E2CC3323251AFB46B1A5 /* SoftDeckNetworking */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 11771020DA7261463423EA8B /* XCLocalSwiftPackageReference "../../Packages/SoftDeckNetworking" */;
+			productName = SoftDeckNetworking;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D5E7DFC4C811D78DFB559DDB /* Project object */;
+}

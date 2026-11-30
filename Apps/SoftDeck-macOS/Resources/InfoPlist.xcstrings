@@ -1,0 +1,23 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocalNetworkUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tìm thiết bị SoftDeck lân cận, ghép đôi an toàn và kết nối với thiết bị đã tin cậy."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find nearby SoftDeck devices, pair them securely, and connect to trusted devices."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

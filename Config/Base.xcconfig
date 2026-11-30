@@ -1,0 +1,10 @@
+// Shared defaults for both apps and their test targets.
+#include "Version.xcconfig"
+SWIFT_VERSION = 6.0
+SWIFT_STRICT_CONCURRENCY = complete
+CODE_SIGN_STYLE = Automatic
+
+SOFTDECK_IOS_DISPLAY_NAME = SoftDeck
+SOFTDECK_IOS_BUNDLE_IDENTIFIER = com.softmanh.softdeck.ios
+SOFTDECK_AGENT_DISPLAY_NAME = SoftDeck Agent
+SOFTDECK_AGENT_BUNDLE_IDENTIFIER = com.softmanh.softdeck.agent
